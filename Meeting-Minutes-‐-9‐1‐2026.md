@@ -60,19 +60,19 @@ https://tableau.calstate.edu/views/LaborMarketOutcomes/LaborMarketDashboard?%3Ae
 # Deliverables For Next Week
 
 -  What do we want our final compensation report to say/look like. (*Kaitlyn, Jillian, Sid*)
-  - Use fake data, make it what our goal should be. (Mock up, 1 page)
+   - Use fake data, make it what our goal should be. (Mock up, 1 page)
 
 - Deep dive on Faculty pay data sources. (*Grace, Rishan, James, Weston*)
 
-  - What confounders and data quality issues are you worried about.
-  - Do we have access to the data? How easy is it to use?
-  - What are the top contenders for the data sources. (Top 3ish)
+   - What confounders and data quality issues are you worried about.
+   - Do we have access to the data? How easy is it to use?
+   - What are the top contenders for the data sources. (Top 3ish)
 
 - Deep dive on Student Earnings. (*Nicholas, Yahir, Pranav*)
 
-  - What confounders and data quality issues are you worried about. Are we looking at the data the correct way?
-  - Do we have access to the data? How easy is it to use?
-  - What are the top contenders for the data sources. (Top 3ish)
+   - What confounders and data quality issues are you worried about. Are we looking at the data the correct way?
+   - Do we have access to the data? How easy is it to use?
+   - What are the top contenders for the data sources. (Top 3ish)
 
 - Where will we put our documentation? (*Sam, McCay*)
 
