@@ -9,7 +9,7 @@ How do faculty salaries compare to graduates of the same programs; how does the 
 
 # Team Tools
 
-- [Meeting Minutes](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Meeting-Minutes)
+- [Meeting Minutes](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Meeting-Minutes) - Catch up on past meetings
 
 # AI Policy
 (Proposed by Leila)
