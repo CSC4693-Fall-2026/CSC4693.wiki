@@ -1,4 +1,4 @@
-# Team Tools
+# Team Tools Reference
 - [Meeting Minutes](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Meeting-Minutes)
 - [On Creating Issues](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Creating-Issues)
 - [Compensation Report](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Compensation-Report)
