@@ -25,11 +25,7 @@ https://collegescorecard.ed.gov/data/ (Common Third party data source)
 
 - Sid: Found resources through College Board. Discrepancies vary a lot in early careers especially in non-STEM. Mid-careers have a smaller discrepancy. Discrepancy meaning median differences between early and mid-career.
 
-
-
 - Kaitlyn: Found a lot of similar sources to the former Students. Some interesting other sources.
-
-
 
 - Sam: Found it easier to find Faculty data rather than student data. Cal Poly graduate status reports exist as well, by college at Cal Poly.
 https://tableau.calstate.edu/views/LaborMarketOutcomes/LaborMarketDashboard?%3Aembed=y&%3AisGuestRedirectFromVizportal=y
@@ -39,14 +35,10 @@ https://tableau.calstate.edu/views/LaborMarketOutcomes/LaborMarketDashboard?%3Ae
  https://data.aaup.org/fcs-ft-faculty-salaries/
  https://www.census.gov/data/tables/2022/demo/educational-attainment/acs-detailed-tables.html
 
- - Nicholas: Found a cool NCSES data sheet.
- https://ncses.nsf.gov/pubs/nsf21308/report/postgraduation-trends
+- Nicholas: Found a cool NCSES data sheet. https://ncses.nsf.gov/pubs/nsf21308/report/postgraduation-trends
 
-
-
-
- - Pranav: Focused on Business vs History programs. Explored Student and Faculty incentives. Questioned why History is so underpaid, so why are people doing that still?
-   - Lucas Comment We should look at people regardless of whether they stay in a field of their major or not.
+- Pranav: Focused on Business vs History programs. Explored Student and Faculty incentives. Questioned why History is so underpaid, so why are people doing that still?
+  - Lucas Comment We should look at people regardless of whether they stay in a field of their major or not.
   Really cool data tool: https://lehd.ces.census.gov/applications/pseo/?type=flows&specificity=2&state=08&institution=08&degreelevel=05&gradcohort=0000-3&filter=5&program=52,45&display=count&destination=industry
 
 - Grace: Also looked at the National Education Association. As well as factors like Union vs Non-Union as well as HBCU salaries.
@@ -68,23 +60,24 @@ https://tableau.calstate.edu/views/LaborMarketOutcomes/LaborMarketDashboard?%3Ae
 # Deliverables For Next Week
 
 -  What do we want our final compensation report to say/look like. (*Kaitlyn, Jillian, Sid*)
+  - Use fake data, make it what our goal should be. (Mock up, 1 page)
 
-   - Use fake data, make it what our goal should be. (Mock up, 1 page)
+- Deep dive on Faculty pay data sources. (*Grace, Rishan, James, Weston*)
 
- - Deep dive on Faculty pay data sources. (*Grace, Rishan, James, Weston*)
-   - What confounders and data quality issues are you worried about.
-   - Do we have access to the data? How easy is it to use?
-   - What are the top contenders for the data sources. (Top 3ish)
+  - What confounders and data quality issues are you worried about.
+  - Do we have access to the data? How easy is it to use?
+  - What are the top contenders for the data sources. (Top 3ish)
 
- - Deep dive on Student Earnings. (*Nicholas, Yahir, Pranav*)
-   - What confounders and data quality issues are you worried about. Are we looking at the data the correct way?
-   - Do we have access to the data? How easy is it to use?
-   - What are the top contenders for the data sources. (Top 3ish)
+- Deep dive on Student Earnings. (*Nicholas, Yahir, Pranav*)
 
+  - What confounders and data quality issues are you worried about. Are we looking at the data the correct way?
+  - Do we have access to the data? How easy is it to use?
+  - What are the top contenders for the data sources. (Top 3ish)
 
- - Where will we put our documentation? (*Sam, McCay*)
-   - Solicit from the group and set it up.
+- Where will we put our documentation? (*Sam, McCay*)
 
+  - Solicit from the group and set it up.
 
- - Reconcile the AI policy (*Leila*)
-   - Get opinions and write up the policy.
+- Reconcile the AI policy (*Leila*)
+
+  - Get opinions and write up the policy.
