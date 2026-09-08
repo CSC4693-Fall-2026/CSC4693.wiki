@@ -11,3 +11,7 @@ Linking to other pages is straight forward with this syntax
 ```
 [[<Link Name>|<Name of Page>]]
 ```
+Linking to external or internal sources uses the following syntax
+```
+[<Name>](<link.xyz>)
+```
