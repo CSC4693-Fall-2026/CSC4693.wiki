@@ -1,5 +1,7 @@
 Welcome to the official Wiki of CSC 4693 - Fall 2026.
 
+[How To Use Wiki](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Using-Wiki)
+
 # Project Overview
 
 This wiki will document the work and findings of our project to answer the following question:
