@@ -20,16 +20,14 @@
 
 For the purposes of this conceptual exploration, we decided on using data from only Cal Poly students and faculty. This helps address the major issue of salary resources lacking major/department data; by working with a small number of individuals, we can manually fill in that information ourselves using Cal Poly's faculty and staff page.
 
-- College Scorecard Data (For graduate earnings data)
-- Government Compensation in California (GCC) (Contains earnings data for Cal Poly faculty/staff)
+- [College Scorecard Data](https://collegescorecard.ed.gov/data/) (For graduate earnings data)
+- [Government Compensation in California (GCC)](https://gcc.sco.ca.gov/Reports/Explore.aspx) (Contains earnings data for Cal Poly faculty/staff)
 
 --- 
 ## Dataset
 
 - Graduate data: [Link here](https://github.com/CSC4693-Fall-2026/CSC4693/blob/6-steel-thread/Steel%20Thread/for_analysis/calpoly_scorecard.csv)
 - Faculty data: [Link here](https://github.com/CSC4693-Fall-2026/CSC4693/blob/6-steel-thread/Steel%20Thread/for_analysis/calpoly_major_medians.csv)
-
-[Link to compiled csv]()
 
 ---
 ## Analysis
