@@ -4,3 +4,4 @@ Below are the compiled meeting minutes from previous courses:
 | --- |
 | [9/1/2026](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Meeting-Minutes-%E2%80%90-9%E2%80%901%E2%80%902026) |
 | [9/8/2026](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Meeting-Minutes-%E2%80%90-9%E2%80%908%E2%80%902026) |
+| [9/15/2026](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Meeting-Minutes-%E2%80%90-9%E2%80%9015%E2%80%902026) |
