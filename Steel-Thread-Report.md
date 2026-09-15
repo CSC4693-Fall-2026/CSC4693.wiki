@@ -21,7 +21,7 @@
 For the purposes of this conceptual exploration, we decided on using data from only Cal Poly students and faculty. This helps address the major issue of salary resources lacking major/department data; by working with a small number of individuals, we can manually fill in that information ourselves using Cal Poly's faculty and staff page.
 
 - [College Scorecard Data](https://collegescorecard.ed.gov/data/) (For graduate earnings data)
-- [Government Compensation in California (GCC)](https://gcc.sco.ca.gov/Reports/Explore.aspx) (Contains earnings data for Cal Poly faculty/staff)
+- [Transparent California (2024)](https://transparentcalifornia.com/salaries/2024/california-state-university) (Contains earnings data for Cal Poly faculty/staff)
 
 --- 
 ## Dataset
@@ -49,6 +49,6 @@ Aggregate earnings across different groups:
 
 #### Pre-processing
 
-- GCC data is very expansive, but does not include major/program features, so we manually had to find this data from the school's specific faculty page to fill in.
+- Transparent California data is very expansive, but does not include major/program features, so we manually had to find this data from the school's specific faculty page to fill in.
 - Cleaning data to use a standard list of majors/programs which may slightly differ was tedious ("Chemistry" vs "Chemistry and Biochemistry").
 - Plenty of missing/outlier data (Emeritus professors, niche programs)
