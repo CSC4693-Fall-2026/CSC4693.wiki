@@ -18,7 +18,7 @@
   - Make good visualization by removing a lot of "chart junk", get down to essence of it and the story you are trying to tell
 
 ## Faculty Data Group:
-- Faculty Data Parquet: https://drive.google.com/drive/folders/1_LP8jV4hufEbHZGXeVdRZ-It0lh1VJyD?usp=drive_link
+- Faculty Data Parquet: https://drive.google.com/drive/folders/1JIC3yfQ-2-siGTgWW8LAvi-2jwqDDESW
 - Report: https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Faculty-Data-%E2%80%90-Week-3
 - Transparent California is what they mainly focused on, data from 2011-2024
 - Biggest issue when cleaning the dataset was no IDs
