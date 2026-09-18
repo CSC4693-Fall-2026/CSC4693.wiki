@@ -22,6 +22,12 @@ Assignments/Deligation:
 1. [The Rise of Generative AI LLMs](https://informationisbeautiful.net/visualizations/the-rise-of-generative-ai-large-language-models-llms-like-chatgpt/#suing)
 2. [Ukraine Russian War](https://informationisbeautiful.net/visualizations/ukraine-russian-war-infographics-data-visuals/#two-years)
 3. [Head Index Study](https://www.nytimes.com/interactive/2026/09/05/opinion/editorials/extreme-heat-summer.html?unlocked_article_code=1.BFE.Wzzy.7ZodHLc1hGWu&smid=url-share)
+
+### Weston's Finds:
+1. [Extensive Data Shows Punishing Reach of Racism for Black Boys](https://www.nytimes.com/interactive/2018/03/19/upshot/race-class-white-and-black-men.html)
+2. [Women Pocket Study](https://pudding.cool/2018/08/pockets)
+3. [Data Visualization: Racial Disparities in Homelessness](https://endhomelessness.org/resources/sharable-graphics/data-visualization-racial-disparities-in-homelessness/) I disliked some elements of this.
+
 #### Notes:
 
 ## Summary of Findings from Research
