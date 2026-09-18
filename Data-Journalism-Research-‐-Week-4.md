@@ -9,7 +9,7 @@ Assignments/Deligation:
 ### Nick's Finds:
 
 #### WSJ:
-1. [What we know about americas billionaries](https://www.wsj.com/finance/investing/what-we-know-about-americas-billionaires-1-135-and-counting-98d22268)
+1. [What we know about americas billionaries](https://www.wsj.com/finance/investing/what-we-know-about-americas-billionaires-1-135-and-counting-98d2226)
 
 2. [Americans up and moved during the pandemic](https://www.wsj.com/us-news/americans-up-and-moved-during-the-pandemic-heres-where-they-went-11620734566)
 
@@ -22,3 +22,18 @@ Assignments/Deligation:
 1. [The Rise of Generative AI LLMs](https://informationisbeautiful.net/visualizations/the-rise-of-generative-ai-large-language-models-llms-like-chatgpt/#suing)
 2. [Ukraine Russian War](https://informationisbeautiful.net/visualizations/ukraine-russian-war-infographics-data-visuals/#two-years)
 
+#### Notes:
+
+
+### Dislikes:
+- Clear pop-up window in a larger website (not integrated)
+- Interactive friction
+- Too much interactivity that reduces usability
+
+### Likes:
+- Replayable graphic that gives information (feels interactive but all that you need to do is scroll)
+- Animated visualization that encompasses storyline (graphic from where people started to where they ended)
+- Visualization changed based on section you were in
+- Large graphic as "hook" that is databased
+- Scrolling highlights different aspects of the data, easy to use and still get high levels of detail
+- Many different visuals of the data
