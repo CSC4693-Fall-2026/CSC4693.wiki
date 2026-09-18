@@ -21,10 +21,10 @@ Assignments/Deligation:
 ### Grace's Finds:
 1. [The Rise of Generative AI LLMs](https://informationisbeautiful.net/visualizations/the-rise-of-generative-ai-large-language-models-llms-like-chatgpt/#suing)
 2. [Ukraine Russian War](https://informationisbeautiful.net/visualizations/ukraine-russian-war-infographics-data-visuals/#two-years)
-
+3. [Head Index Study](https://www.nytimes.com/interactive/2026/09/05/opinion/editorials/extreme-heat-summer.html?unlocked_article_code=1.BFE.Wzzy.7ZodHLc1hGWu&smid=url-share)
 #### Notes:
 
-
+## Summary of Findings from Research
 ### Dislikes:
 - Clear pop-up window in a larger website (not integrated)
 - Interactive friction
@@ -38,14 +38,14 @@ Assignments/Deligation:
 - Scrolling highlights different aspects of the data, easy to use and still get high levels of detail
 - Many different visuals of the data
 
-### Wants:
+### What we want:
 - One page scrollable data
 - Header is a data visualization that hooks the user 
 
 Header: visualization animated of student vs faculty pay (x axis - "time", y axis - pay, color coded by major, shape s) scroll and then ends with gaps between faculty and student pay
 Scroll: visualization's by college, uc/csu, graphic of pay gaps
 
-### Deliverables:
+## Deliverables:
 - 3 articles / visualizations we want to emulate (top 3 are Pockets, Racism Data Dots, and WSJ billionaires)
 - Recreate 4 visualizations (2 animated, 2 scrollable)
 - Dot's animated visual (Nick), Scrollable gap visual like the pockets (Weston), Scrollable map visual like WSJ billionaires (Grace), Some type of animated CSU vs UC visual (Leila) 
