@@ -46,7 +46,7 @@ Header: visualization animated of student vs faculty pay (x axis - "time", y axi
 Scroll: visualization's by college, uc/csu, graphic of pay gaps
 
 ### Deliverables:
-- 3 articles / visualizations we want to emulate
+- 3 articles / visualizations we want to emulate (top 3 are Pockets, Racism Data Dots, and WSJ billionaires)
 - Recreate 4 visualizations (3 animated, one scrollable)
 - Dot's animated visual (Nick), Scrollable gap visual like the pockets (Weston), Scrollable map visual like WSJ billionaires (Grace), Some type of CSU vs UC visual (Leila) 
 - Update with visual in Slack by 7pm Monday.
