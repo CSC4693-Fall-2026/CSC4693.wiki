@@ -44,3 +44,8 @@ Assignments/Deligation:
 
 Header: visualization animated of student vs faculty pay (x axis - "time", y axis - pay, color coded by major, shape s) scroll and then ends with gaps between faculty and student pay
 Scroll: visualization's by college, uc/csu, graphic of pay gaps
+
+### Deliverables:
+- 3 articles / visualizations we want to emulate
+- Recreate 4 visualizations (3 animated, one scrollable)
+- Dot's animated visual (Nick), Scrollable gap visual like the pockets (Weston), Scrollable map visual like WSJ billionaires (Grace), Some type of CSU vs UC visual (Leila) 
