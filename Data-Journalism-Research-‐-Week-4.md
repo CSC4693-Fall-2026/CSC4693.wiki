@@ -18,3 +18,7 @@ Assignments/Deligation:
 * All the user has to do is scroll
 * Takes you on a "tour" of interesting data and takeaways
 
+### Grace's Finds:
+1. [The Rise of Generative AI LLMs](https://informationisbeautiful.net/visualizations/the-rise-of-generative-ai-large-language-models-llms-like-chatgpt/#suing)
+2. [Ukraine Russian War](https://informationisbeautiful.net/visualizations/ukraine-russian-war-infographics-data-visuals/#two-years)
+
