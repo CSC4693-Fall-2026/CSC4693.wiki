@@ -42,5 +42,5 @@ Assignments/Deligation:
 - One page scrollable data
 - Header is a data visualization that hooks the user 
 
-Header: visualization animated of student vs faculty pay (x axis - "time", y axis - pay, color coded by major, shape s)
-Scroll: visualization by major, 
+Header: visualization animated of student vs faculty pay (x axis - "time", y axis - pay, color coded by major, shape s) scroll and then ends with gaps between faculty and student pay
+Scroll: visualization's by college, uc/csu, graphic of pay gaps
