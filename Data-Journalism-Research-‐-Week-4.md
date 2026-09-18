@@ -34,6 +34,13 @@ Assignments/Deligation:
 - Replayable graphic that gives information (feels interactive but all that you need to do is scroll)
 - Animated visualization that encompasses storyline (graphic from where people started to where they ended)
 - Visualization changed based on section you were in
-- Large graphic as "hook" that is databased
+- Large graphic as "hook" that is data-based
 - Scrolling highlights different aspects of the data, easy to use and still get high levels of detail
 - Many different visuals of the data
+
+### Wants:
+- One page scrollable data
+- Header is a data visualization that hooks the user 
+
+Header: visualization animated of student vs faculty pay (x axis - "time", y axis - pay, color coded by major, shape s)
+Scroll: visualization by major, 
