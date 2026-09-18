@@ -9,7 +9,7 @@ Assignments/Deligation:
 ### Nick's Finds:
 
 #### WSJ:
-1. [What we know about americas billionaries](https://www.wsj.com/finance/investing/what-we-know-about-americas-billionaires-1-135-and-counting-98d2226)
+1. [What we know about americas billionaries](https://www.wsj.com/finance/investing/what-we-know-about-americas-billionaires-1-135-and-counting-98d22268)
 
 2. [Americans up and moved during the pandemic](https://www.wsj.com/us-news/americans-up-and-moved-during-the-pandemic-heres-where-they-went-11620734566)
 
