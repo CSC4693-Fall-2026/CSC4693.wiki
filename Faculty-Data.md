@@ -1,5 +1,7 @@
 # Current State Of Faculty Data (Updated 9/21/2026)
 
+Currently accounting for **11** schools and **56,124** faculty
+
 ## Shape and Schema of the Data
 
 The dataset we are building for the faculty salary contains the following columns.
