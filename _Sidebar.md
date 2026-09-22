@@ -9,5 +9,6 @@
 
 ## Research and Data
 - [Research & Sources](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Research)
+- [Faculty Data](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Faculty-Data)
 - [Compensation Report](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Compensation-Report)
 - [Steel Thread Report](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Steel-Thread-Report)
