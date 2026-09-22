@@ -8,6 +8,9 @@ This page is dedicated to catching up new members while also being a hub to reso
 - Steel Thread
 ```
 ## Faculty Data
+We are currently in the process of constructing a unified dataset that contains indiviudal faculty data across multiple CSUs that includes both the programs they teach and their earnings. After scouring through many resources online, we found that such a useful dataset does not really yet exist, and so a major contribution of the project moving forward would be the creation of such a dataset for future use.
+
+_"The current plan for CSU data is to scrape all their websites for [name, department, campus] then join that data via the name and campus onto the existing Transparent California data that we already have. * The limitation of this is that we will not have data for people whose name is censored or if multiple people with the same name work at the same campus they will be dropped as well."_
 
 [More details here](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Faculty-Data)
 
