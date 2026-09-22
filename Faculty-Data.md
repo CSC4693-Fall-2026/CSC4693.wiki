@@ -80,6 +80,8 @@ Web scraped faculty information using sources below. You can find parquets in th
 - East Bay: https://www.csueastbay.edu/directory/profiles/bycollege.html
 - Fresno: https://directory.fresnostate.edu/
 
+- CSUN, CSULA, CSULB, CSUCI, and CSUB: [All data scraping links are in the Colab Notebook in the Data Scrapers folder in Faculty](https://github.com/CSC4693-Fall-2026/CSC4693/blob/main/Faculty/data_scrapers/csu_data_scraper-3.ipynb)
+
 
 ## CSU Schema
 The sources were very different when scraping, and our group did not fully agree on one schema. Additionally, some sources had additional data like hire date, that we felt should be included where possible. Below is the schema for the CSUs, they will require some column cleaning before you are able to join. We have tried to indicate ones that will need particular cleaning. Any year that is listed is the start year of the faculty, even if the column names are different. Some parquets have just professors, some have other faculty as well (electricians, librarians, etc.), this will need cleaning once they are all combined. You can likely reuse a lot of the code that we did to clean our UC dataset.
@@ -137,6 +139,42 @@ The sources were very different when scraping, and our group did not fully agree
 | title| STR    |  TitleName   |
 | department  | STR    |  DepartmentName   |
 | school  | STR    |  California State University, Fresno   |
+
+
+#### CSU Northridge
+| Column    | Type | How it is formatted in the parquet |
+| -------- | ------- | ------- |
+| name  | STR    |  First Last   |
+| department  | STR    |  DepartmentName   |
+| school  | STR    |  California State University, Northridge   |
+
+#### CSU Los Angeles
+| Column    | Type | How it is formatted in the parquet |
+| -------- | ------- | ------- |
+| name  | STR    |  First Last   |
+| department  | STR    |  DepartmentName   |
+| school  | STR    |  California State University, Los Angeles  |
+
+#### CSU Long Beach
+| Column    | Type | How it is formatted in the parquet |
+| -------- | ------- | ------- |
+| name  | STR    |  First Last   |
+| department  | STR    |  DepartmentName   |
+| school  | STR    |  California State University, Long Beach   |
+
+#### CSU Bakersfield
+| Column    | Type | How it is formatted in the parquet |
+| -------- | ------- | ------- |
+| name  | STR    |  First Last   |
+| department  | STR    |  DepartmentName   |
+| school  | STR    |  California State University, Bakersfield   |
+
+#### CSU Channel Islands
+| Column    | Type | How it is formatted in the parquet |
+| -------- | ------- | ------- |
+| name  | STR    |  First Last   |
+| department  | STR    |  DepartmentName   |
+| school  | STR    |  California State University, Channel Islands   |
 
 
 # Other Data Resources
