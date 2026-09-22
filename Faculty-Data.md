@@ -69,7 +69,7 @@ To see what filters are used review the following python notebook: [Filter & Sor
 The current plan for CSU data is to scrape all their websites for [name, department, campus] then join that data via the name and campus onto the existing **Transparent California** data that we already have.
     * The limitation of this is that we will not have data for people whose name is censored or if multiple people with the same name work at the same campus they will be dropped as well. 
 
-### CSU Faculty Sources
+#### CSU Faculty Sources
 Web scraped faculty information using sources below. You can find parquets in the Google Drive
 (Scripts to web scrape were written by Claude, and then verified for accuracy by Rishan)
 
