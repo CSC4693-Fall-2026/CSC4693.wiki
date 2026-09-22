@@ -1,12 +1,12 @@
 This page is dedicated to catching up new members while also being a hub to resources that are currently relevant in the project!
 
 **Reminder:** Our goal is to compare and analyze earnings between faculty and graduate students across different programs/fields-of-study.
-
-# Current (This Week's) Teams (9/15-9/22)
+```
+---- Current Teams (9/15-9/22) ----
 - Faculty Data
 - Data Journalism
 - Steel Thread
-
+```
 ## Faculty Data
 
 [More details here](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Faculty-Data)
