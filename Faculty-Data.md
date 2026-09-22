@@ -137,3 +137,9 @@ The sources were very different when scraping, and our group did not fully agree
 | title| STR    |  TitleName   |
 | department  | STR    |  DepartmentName   |
 | school  | STR    |  California State University, Fresno   |
+
+
+# Other Data Resources
+- [OpenPayrolls's University and College Employee Salaries (https://openpayrolls.com/university-college) (Potential Secondary Source)
+- [AAUP's FCS FT Faculty Salaries](https://data.aaup.org/fcs-ft-faculty-salaries/) (Lacks individual data)
+
