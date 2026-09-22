@@ -15,29 +15,66 @@ Why not others:
 Scope:
 - California public universities (CSU / UC)
 
+Data sources used:
+- `Most-Recent-Cohorts-Field-of-Study.csv`
+- `Most-Recent-Cohorts-Institution.csv`
+- `CW2024_prelim.xlsx` CSU / UC crosswalk
+
 
 ## Rough Schema
-- Rows: one row per institution x 4-digit CIP program x credential level
-- Columns:
-  - Institution keys and metadata: UNITID, INSTITUTION, SYSTEM (CSU/UC), city, state, undergrad_enrollment
-  - Program identifiers:
-    - cipcode, program, credlev, completions
-  - Earnings:
-    - earn_mdn_1yr
-    - earn_mdn_4yr
-    - earn_mdn_5yr
-    - earn_count_1yr
-    - earn_count_4yr
-    - earn_count_5yr
-  - Availability status: (Scorecard withholds any cell with < 16 people, replaces with PS, different from absent data, but still not used)
-    - status_1yr
-    - status_4yr
-    - status_5yr
-  - Join Key:
-    - unitid + ... (work in progress / need to find how to join)
+- **Rows:** one row per institution x 4-digit CIP program x credential level
+- **Columns:**
+  - **Institution keys and metadata:**
+    - `unitid`
+    - `institution`
+    - `system` (CSU/UC)
+    - `city`
+    - `state`
+    - `undergrad_enrollment`
+  - **Program identifiers:**
+    - `cipcode`
+    - `program`
+    - `credlev`
+    - `completions`
+  - **Earnings:**
+    - `earn_mdn_1yr`
+    - `earn_mdn_4yr`
+    - `earn_mdn_5yr`
+    - `earn_count_1yr`
+    - `earn_count_4yr`
+    - `earn_count_5yr`
+  - **Availability status:** (Scorecard withholds any cell with < 16 people, replaces with PS, different from absent data, but still not used)
+    - `status_1yr`
+    - `status_4yr`
+    - `status_5yr`
+    - `suppressed` = Scorecard value was listed as `PS`
+    - `not_reported` = no value was reported
+    - `usable` = numeric value is available
+  - Join Keys:
+    - `unitid` is used to join the field-of-study data with institution metadata and the CSU / UC crosswalk
+    - Within the final dataset, records are organized by `unitid + cipcode + credlev`
+    - CIP codes are kept as text to preserve leading 0s
 
 ## Parquet file view (sample of 25):
 
 <img width="1293" height="468" alt="Screenshot 2026-09-21 at 11 29 30 AM" src="https://github.com/user-attachments/assets/c0f8d31c-6853-4e1c-987e-444655ab7467" />
+
+
+### Source History
+
+- **PSEO (Postsecondary Employment Outcomes):**
+  - Considered for detailed earnings and employment outcomes
+  - NOT USED because California institutions are not included
+- **CSU / UC Earnings Data:**
+  - Useful for longer-term outcomes (10 year earnings)
+  - NOT USED because mostly limited to summary statistics 
+- **GSR (Cal Poly Graduate Status Report):**
+  - Relevant for Cal Poly specific graduate outcomes
+  - Limited to one university and does not support comparisons across UC / CSU schools
+  - NOT USED because data is also not accessible
+- **College Scorecard:**
+  - Selected because it provides standardized institution and program level earnings data 
+  - Covers California universities
+  - Publicly downloadable and easier to process into a dataset
 
 
