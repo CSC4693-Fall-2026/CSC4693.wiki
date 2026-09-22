@@ -10,9 +10,9 @@ How do faculty salaries compare to graduates of the same programs; how does the 
 
 # Getting Started
 
-[Faculty Data Progress]()
+[Faculty Data Progress](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Faculty-Data)
 
-[Student Data Progress]()
+[Student Data Progress](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Student-Data-Documentation)
 
 [Mock-Up Report Progress]()
 
