@@ -14,6 +14,6 @@ How do faculty salaries compare to graduates of the same programs; how does the 
 
 [Student Data Progress](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Student-Data-Documentation)
 
-[Mock-Up Report Progress]()
+[Mock-Up Report Progress](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Compensation-Report)
 
 [Steel Thread]()
