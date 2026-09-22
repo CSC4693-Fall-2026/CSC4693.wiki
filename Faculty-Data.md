@@ -6,8 +6,62 @@ The dataset we are building for the faculty salary contains the following column
 
 | Column    | Type | Description |
 | -------- | ------- | ------- |
-| year  | INT    | $250    |
-| campus | STR     | $250    |
-| first_name    | STR    | $250    |
-|  last_name  |  STR  |    |
-|  last_name  |  STR  |    |
+| year  | INT    |  The reporting year of the record (currently ranging from 2013 to 2024).   |
+| campus | STR     | The specific university campus (e.g., "santa cruz", "berkeley", etc.).    |
+| first_name    | STR    | Faculty member's first name.   |
+| last_name  |  STR  | Faculty member's last name.   |
+| title_name  |  STR  |  Faculties listed staff title.  |
+| department |  STR  | Standardized faculty department bucket. (see below) |
+| base_pay | INT | Base faculty salary. |
+| gross_pay | INT | Total faculty compensation. |
+| overtime_pay | INT | faculty overtime compensation. |
+| other_pay | INT | Additional stipends, bonuses, or other compensation. |
+
+Raw data and cleaned parquets can be found at the following [Google Drive](https://drive.google.com/drive/folders/1JIC3yfQ-2-siGTgWW8LAvi-2jwqDDESW?usp=drive_link)
+
+## Department Buckets
+
+After reviewing the research done by the [Academic Pay Lab](https://www.academicpaylab.org/), looking at the data we had, and using Cal Poly SLOs departments we have come up with the following department buckets.
+
+*Note from the UC data alone there existed over 4000 unique departments so distilling is very necessary.*
+
+* Engineering 
+    * Currently accounts for **(136 departments)**
+* Computer Science
+    * Currently accounts for **(40 departments)**
+* Science & Mathematics
+    * Currently accounts for **(258 departments)**
+* Medicine & Heath Sciences
+    * Currently accounts for **(1,178 departments)**
+* Business, Economics & Finance
+    * Currently accounts for **(32 departments)**
+* Agriculture, Food & Animal
+    * Currently accounts for **(27 departments)**
+* Architecture & Environmental Design
+    * Currently accounts for **(34 departments)**
+* Humanities & Languages
+    * Currently accounts for **(342 departments)**
+* Social Sciences & Communication
+    * Currently accounts for **(124 departments)**
+* Education & Public Administration
+    * Currently accounts for **(58 departments)**
+
+To see what filters are used review the following python notebook: [Filter & Sort Notebook](https://github.com/CSC4693-Fall-2026/CSC4693/blob/main/Faculty/filter_and_sort.ipynb)
+
+*Uncategorizable or administrative/support units not fitting these educational departments were filtered out in an "Other" category during processing.* 
+
+## Methodology & Data Collection Notes
+
+* All current data from the UC's was obtained via a California Public Records Act (CPRA) filing McCay filed on 9/16/26 as of 9/21/26 the CSUs have not responded. They only had department data for after 2013 hence why we are not doing 2013-2024 as opposed to the records that Transparent California had. 
+
+**Note of Tenure and Hire Year Tracking**
+
+* Because explicit original hire dates were unavailable in the current raw data, faculty tenures are measured starting from **2014**
+    * This ensures that "Year 1" salaries reflect and actual initial year of employment observed in the time frame rather than the first observation of an existing employee.
+    * The consequence of doing this is we lose a lot of data points on everyone who was hired before 2014. 
+
+### Current work on CSUs 
+
+The current plan for CSU data is to scrape all their websites for [name, department, campus] then join that data via the name and campus onto the existing **Transparent California** data that we already have.
+    * The limitation of this is that we will not have data for people whose name is censored or if multiple people with the same name work at the same campus they will be dropped as well. 
+ 
