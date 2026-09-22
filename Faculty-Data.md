@@ -81,8 +81,10 @@ Web scraped faculty information using sources below. You can find parquets in th
 - East Bay: https://www.csueastbay.edu/directory/profiles/bycollege.html
 
 
-### CSU Schema
-The sources were very different when scraping, and our group did not fully agree on one schema. Additionally, some sources had additional data like hire date, that we felt should be included where possible. Below is the schema for the CSUs, they will require some column cleaning before you are able to join. We have tried to indicate ones that will need particular cleaning. **Additionally, ensuring that the data is accurate with another set of eyes would be very appreciated.** 
+## CSU Schema
+The sources were very different when scraping, and our group did not fully agree on one schema. Additionally, some sources had additional data like hire date, that we felt should be included where possible. Below is the schema for the CSUs, they will require some column cleaning before you are able to join. We have tried to indicate ones that will need particular cleaning. 
+
+**Additionally, ensuring that the data is accurate with another set of eyes would be very appreciated.** 
 
 #### CSU East Bay
 | Column    | Type | Formatting |
