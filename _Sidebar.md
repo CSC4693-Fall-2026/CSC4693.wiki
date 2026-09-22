@@ -1,4 +1,6 @@
 # Reference
+[Home](https://github.com/CSC4693-Fall-2026/CSC4693/wiki)
+
 ## Team Tools
 - [Meeting Minutes](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Meeting-Minutes)
 - [On Creating Issues](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Creating-Issues)
