@@ -76,19 +76,64 @@ Web scraped faculty information using sources below. You can find parquets in th
 - San Francisco: https://bulletin.sfsu.edu/faculty/
 - Chico: https://catalog.csuchico.edu/faculty-az/#facultytext
 - Dominguez Hills: https://catalog.csudh.edu/general-information/faculty/
-- Fresno: https://directory.fresnostate.edu/
 - Sacramento: https://catalog.csus.edu/faculty-directory/
 - East Bay: https://www.csueastbay.edu/directory/profiles/bycollege.html
+- Fresno: https://directory.fresnostate.edu/
 
 
 ## CSU Schema
-The sources were very different when scraping, and our group did not fully agree on one schema. Additionally, some sources had additional data like hire date, that we felt should be included where possible. Below is the schema for the CSUs, they will require some column cleaning before you are able to join. We have tried to indicate ones that will need particular cleaning. 
+The sources were very different when scraping, and our group did not fully agree on one schema. Additionally, some sources had additional data like hire date, that we felt should be included where possible. Below is the schema for the CSUs, they will require some column cleaning before you are able to join. We have tried to indicate ones that will need particular cleaning. Any year that is listed is the start year of the faculty, even if the column names are different. Some parquets have just professors, some have other faculty as well (electricians, librarians, etc.), this will need cleaning once they are all combined. You can likely reuse a lot of the code that we did to clean our UC dataset.
 
 **Additionally, ensuring that the data is accurate with another set of eyes would be very appreciated.** 
 
+#### San Francisco State University
+| Column    | Type | How it is formatted in the parquet |
+| -------- | ------- | ------- |
+| name  | STR    |  First Last   |
+| title| STR    |  TitleName in DepartmentName  |
+| department  | STR    |  DepartmentName   |
+| school  | STR    |  San Francisco State University   |
+| start_date  | STR    |  StartYear   |
+
+#### Chico State University
+| Column    | Type | How it is formatted in the parquet |
+| -------- | ------- | ------- |
+| name  | STR    |  First Last   |
+| title| STR    |  TitleName   |
+| department  | STR    |  DepartmentName   |
+| school  | STR    |  California State University, Chico   |
+| year  | STR    |  StartYear   |
+
+#### CSU Dominguez Hills
+| Column    | Type | How it is formatted in the parquet |
+| -------- | ------- | ------- |
+| name  | STR    |  First Last   |
+| title| STR    |  TitleName of DepartmentName   |
+| department  | STR    |  DepartmentName   |
+| school  | STR    |  California State University, Dominguez Hills   |
+| year  | STR    |  StartYear   |
+
+#### CSU Sacramento
+#### CLEAN THIS ONE A BIT MORE ON THE NAME
+| Column    | Type | How it is formatted in the parquet |
+| -------- | ------- | ------- |
+| name  | STR    |  LAST, FIRST   |
+| title| STR    |  TitleName of DepartmentName   |
+| department  | STR    |  DepartmentName   |
+| school  | STR    |  California State University, Sacramento   |
+| start_date  | STR    |  StartYear   |
+
 #### CSU East Bay
-| Column    | Type | Formatting |
+| Column    | Type | How it is formatted in the parquet |
 | -------- | ------- | ------- |
 | name  | STR    |  First Last   |
 | department  | STR    |  DepartmentName   |
 | school  | STR    |  California State University, East Bay   |
+
+#### CSU Fresno
+| Column    | Type | How it is formatted in the parquet |
+| -------- | ------- | ------- |
+| name  | STR    |  First Last   |
+| title| STR    |  TitleName   |
+| department  | STR    |  DepartmentName   |
+| school  | STR    |  California State University, Fresno   |
