@@ -2,6 +2,8 @@
 
 Currently accounting for **11** schools and **56,124** faculty
 
+To see current Faculty analysis: [Faculty Analysis Notebook](https://github.com/CSC4693-Fall-2026/CSC4693/blob/Faculty-Data/Faculty/analyze_faculty.ipynb)
+
 ## Shape and Schema of the Data
 
 The dataset we are building for the faculty salary contains the following columns.
