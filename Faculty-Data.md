@@ -181,6 +181,7 @@ The sources were very different when scraping, and our group did not fully agree
 - Humboldt
 - Sonoma
 - MB
+- San Jose
 - Stanislaus
 - San Bernadino
 - Pomona
