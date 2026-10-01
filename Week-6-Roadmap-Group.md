@@ -1,4 +1,5 @@
-Questions to answer 🤔 
+Questions to answer 🤔
+ 
 **Yahir**
 - High Level
   - How does the relationship between faculty compensation and graduate earnings differ across the different majors in California? (Business vs CS etc)
