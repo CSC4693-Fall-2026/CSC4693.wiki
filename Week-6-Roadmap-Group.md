@@ -17,10 +17,10 @@ Questions to answer 🤔
 
 **Weston**
 * High Level
-** What are student/faculty correlated with? What are the statistically significant and insignificant predictors of faculty salary?
-** What other aggregated datasets/summaries exist in this space? Do the results generally agree or disagree? Why?
-** How do the distributions of salaries look across majors, universities, and student/faculty status?
-** For a given program, how many students go back to research/academia? 
+     * What are student/faculty correlated with? What are the statistically significant and insignificant predictors of faculty salary?
+     * What other aggregated datasets/summaries exist in this space? Do the results generally agree or disagree? Why?
+     * How do the distributions of salaries look across majors, universities, and student/faculty status?
+     * For a given program, how many students go back to research/academia? 
 * Low Level
-** What are the salary gaps and summary statistics across varying levels of splits (major, university, system, etc.)?
-** What are the outliers, and can they be explained across the data set?
+     * What are the salary gaps and summary statistics across varying levels of splits (major, university, system, etc.)?
+     *  What are the outliers, and can they be explained across the data set?
