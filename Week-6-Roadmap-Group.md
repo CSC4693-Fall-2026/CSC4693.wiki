@@ -30,87 +30,50 @@ Questions to answer 🤔
 * How do salaries compare between different college majors? Does the difference in salary correlate with differences in industries and career opportunities?
 * Do salary differences between graduates from different colleges change depending on their major, the success or reputation of the college, or other factors? What is the relationship between college, major, and post-graduation salary?
 
-# McCay's Roadmap
+**McCay**
 
-## Chapter 1: A simple tenure
+**Simple Questions:**
 
 <ins>def tenure</ins>: the length of time someone holds a job or office
 
 * For **faculty** this is how long they've been working at their university.
 * For **students** this is how long they've been in their career.
 
-### Question 1:
-    Dear traveler, what does the trajectory of faculty salaries vs alumni salaries compare over their tenure, broken down by department?
+Dear traveler, what does the trajectory of faculty salaries vs alumni salaries compare over their tenure, broken down by department?
 
 **To answer this question we need:** 
 
 * Faculty: Department, Base Salary, Year, Tenure.
 * Student: (Feild of study =? Department), Earnings at whatever years we can get
 
-### Question 2:
-    Dearest traveler, I see you have UCs and CSU systems alone; what does the compensation gap between them at say 1, 5, and 10 years???
+Dearest traveler, I see you have UCs and CSU systems alone; what does the compensation gap between them at say 1, 5, and 10 years???
 
 **To answer this question we need:** 
 
 * Faculty: Campus, Year, Tenure, Base Salary
 
-### Question 3:
-    My dear tranveler, when I grow old and weary would it have been more lucrative to be a Teacher bound to the book or an Industry worker bound to the 9-5? Also by department cause im still having trouble picking my major? :D
+My dear tranveler, when I grow old and weary would it have been more lucrative to be a Teacher bound to the book or an Industry worker bound to the 9-5? Also by department cause im still having trouble picking my major? :D
 
 **To answer this question we need:** 
 
 * Faculty: Year-10 Salaries (median), Deaprtment
 * Student: Year-10 Salaries (median), Department
 
-## Chapter 2: What do the people want to know?? (harder questions)
+**What do the people want to know?? (harder questions)**
 
-### Question 4:
-    I have a question, now I may be *reaching* however, I was wondering do higher-paid faculty cohorts (Comparing CSUs & UCs by department) correlate with steeper salarie trajectories for their alums at the say 5, 10 year marks?
+I have a question, now I may be *reaching* however, I was wondering do higher-paid faculty cohorts (Comparing CSUs & UCs by department) correlate with steeper salarie trajectories for their alums at the say 5, 10 year marks?
 
 **To answer this question we need:** 
 
 * Avg Faculty Salary by department/(system or campus maybe even), Student 5 year and 10 year post degree earnings by Dept/System
 
-### Question 5:
-    Jee wizz this school stuff is super expensive, depending on what track I go, teaching or industry, when will I pay off this degree??
+Jee wizz this school stuff is super expensive, depending on what track I go, teaching or industry, when will I pay off this degree??
 
 **To answer this question we need:** 
 
 * We would want total earnings overtime (probably inflation adjusted) and we would want how much the degrees cost overall probably from schools COAs.
 
-## Apendix Categories
-
-### Foundational things, what can we do with the raw data
-* Whats the median xyzabc
-* Whats the annual increase for xyzabc
-* Where is the plateau for Faculty, where is it for Students?
-* What tenure are the biggest jumps
-* What department has the most or biggest xyzabc
-* Distributions of stuff
-
-### UC vs CSU
-* Whats the difference between CSU prof vs UC prof Year 1 in the same department
-* Do paygaps change overtime and if so how between these systems for professors
-* Lowest paid departments, Highest paid departments bt system.
-
-### Acedemia vs Industry
-* Whats the GAP
-* All the things weve already been asking
-
-### Department vs Department
-* How is retention in these departments
-* Do higher earning departments produce higher earning students
-
-### Timeline Dynamics (a bit harder)
-* How have things changed overtime
-* Inflation Adjust and all that stuff, whats a professors pay like between 2011 and 2024. Idk if this is in our projects mission statement
-* What cohort got it the best, or got it the worst.
-
-### Economics of the degrees
-* Opprotunity cost stuff
-* Can we perdict stuff
-* What would happen to budgets if we paid teachers xyz in abc department compared to xyz school/system.
-
+---
 
 # Re-Ordered and Categorized
 
@@ -177,4 +140,41 @@ Questions to answer 🤔
 * **Faculty** 
 * **Student** 
 * **Other** 
+
+---
+
+
+# Appendix Categories
+
+### Foundational things, what can we do with the raw data
+* What is the median xyzabc
+* What is the annual increase for xyzabc
+* Where is the plateau for Faculty, where is it for Students?
+* What tenure are the biggest jumps
+* What department has the most or biggest xyzabc
+* Distributions of stuff
+
+### UC vs CSU
+* What is the difference between CSU prof vs UC prof Year 1 in the same department
+* Do pay gaps change overtime and if so how between these systems for professors
+* Lowest paid departments, Highest paid departments bt system.
+
+### Academia vs Industry
+* What's the gap
+* All the things we've already been asking
+
+### Department vs Department
+* How is retention in these departments
+* Do higher earning departments produce higher earning students
+
+### Timeline Dynamics (a bit harder)
+* How have things changed overtime
+* Inflation Adjust and all that stuff, whats a professors pay like between 2011 and 2024. Idk if this is in our projects mission statement
+* What cohort got it the best, or got it the worst.
+
+### Economics of the degrees
+* Opportunity cost stuff
+* Can we predict stuff
+* What would happen to budgets if we paid teachers xyz in abc department compared to xyz school/system.
+
  
