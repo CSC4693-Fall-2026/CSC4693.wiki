@@ -25,6 +25,11 @@ Questions to answer 🤔
      * What are the salary gaps and summary statistics across varying levels of splits (major, university, system, etc.)?
      *  What are the outliers, and can they be explained across the data set?
 
+**Jillian**
+* Do salaries for college graduates and teachers accurately correlate with inflation rates, or is the gap between their earnings getting larger over time?
+* How do salaries compare between different college majors? Does the difference in salary correlate with differences in industries and career opportunities?
+* Do salary differences between graduates from different colleges change depending on their major, the success or reputation of the college, or other factors? What is the relationship between college, major, and post-graduation salary?
+
 # McCay's Roadmap
 
 ## Chapter 1: A simple tenure
