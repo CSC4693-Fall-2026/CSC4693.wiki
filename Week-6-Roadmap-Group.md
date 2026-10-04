@@ -35,9 +35,10 @@
 **Simple Questions:**
 
 <ins>def tenure</ins>: the length of time someone holds a job or office
-
 * For **faculty** this is how long they've been working at their university.
 * For **students** this is how long they've been in their career.
+
+---
 
 Dear traveler, what does the trajectory of faculty salaries vs alumni salaries compare over their tenure, broken down by department?
 
