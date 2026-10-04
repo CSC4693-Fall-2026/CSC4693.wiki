@@ -112,8 +112,8 @@ Jee wizz this school stuff is super expensive, depending on what track I go, tea
 **To answer these questions we need:**
 
 * **Faculty** 
-* **Student** 
-* **Other** 
+* **Student** campus, salaries, counts
+* **Other** summary statistics (for CSU vs UC campuses)
 
 ## Trajectories & Paths
 
@@ -138,7 +138,7 @@ Jee wizz this school stuff is super expensive, depending on what track I go, tea
 
 **To answer these questions we need:**
 
-* **Faculty** 
+* **Faculty** campus, salaries, departments, location, counts, department sizes
 * **Student** 
 * **Other** 
 
@@ -149,10 +149,17 @@ Jee wizz this school stuff is super expensive, depending on what track I go, tea
 
 ### Foundational things, what can we do with the raw data
 * What is the median xyzabc
+  * faculty & graduate salaries (1, 5, 10 years)
+    * can split by department, location, campuses, age groups, salary brackets?
 * What is the annual increase for xyzabc
+  * inflation/cost of living
+  * graduate & faculty earnings
+    * by campus, location, department
+  * Tuition prices?
 * Where is the plateau for Faculty, where is it for Students?
 * What tenure are the biggest jumps
 * What department has the most or biggest xyzabc
+  * Graduate vs. faculty earnings gap (lowest, highest)
 * Distributions of stuff
 
 ### UC vs CSU
