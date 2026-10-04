@@ -122,8 +122,9 @@ Questions to answer 🤔
 
 **To answer these questions we need:**
 
-* Faculty & Student departments, campus, counts, salaries.
-* External data sources for aggregates (GCC, TC, College Scorecard, etc)
+* **Faculty** departments, campus, counts, salaries.
+* **Student** departments, campus, counts, salaries.
+* **Other** External data sources for aggregates (GCC, TC, College Scorecard, etc)
 
 ## Baseline Questions
 
@@ -134,8 +135,9 @@ Questions to answer 🤔
 
 **To answer these questions we need:**
 
-* Faculty & Student departments, System, Schools, Job Titles, Salary, total compensation, summary statistics.
-*
+* **Faculty** departments, campus, Job Titles, counts, salaries.
+* **Student** departments, campus, counts, salaries.
+* **Other** summary statistics
 
 ## System Comparisons 
 
@@ -145,7 +147,9 @@ Questions to answer 🤔
 
 **To answer these questions we need:**
 
-*
+* **Faculty** 
+* **Student** 
+* **Other** 
 
 ## Trajectories & Paths
 
@@ -157,7 +161,9 @@ Questions to answer 🤔
 
 **To answer these questions we need:**
 
-*
+* **Faculty** 
+* **Student** 
+* **Other** 
 
 ## Relational Analysis
 
@@ -168,5 +174,7 @@ Questions to answer 🤔
 
 **To answer these questions we need:**
 
-*
+* **Faculty** 
+* **Student** 
+* **Other** 
  
