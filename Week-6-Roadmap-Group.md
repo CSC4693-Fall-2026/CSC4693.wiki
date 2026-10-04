@@ -110,3 +110,63 @@ Questions to answer 🤔
 * Opprotunity cost stuff
 * Can we perdict stuff
 * What would happen to budgets if we paid teachers xyz in abc department compared to xyz school/system.
+
+
+# Re-Ordered and Categorized
+
+## Data Validation, Outliers & External Benchmarks
+
+* What programs have enough student and faculty data to make a fair comparison? (Yahir)
+* What are the outliers, and can they be explained across the dataset? (Weston)
+* What other aggregated datasets/summaries exist in this space? Do the results generally agree or disagree? Why? (Weston)
+
+**To answer these questions we need:**
+
+* Faculty & Student departments, campus, counts, salaries.
+* External data sources for aggregates (GCC, TC, College Scorecard, etc)
+
+## Baseline Questions
+
+* What does typical compensation look like across the different fields for faculty? (Yahir)
+* How do graduate earnings change after graduation? (Yahir)
+* How do the distributions of salaries look across majors, universities, and student/faculty status? (Weston)
+* What are the salary gaps and summary statictics across varying levels of splits (major, university, system, etc)? (Weston)
+
+**To answer these questions we need:**
+
+* Faculty & Student departments, System, Schools, Job Titles, Salary, total compensation, summary statistics.
+*
+
+## System Comparisons 
+
+* What is the compensation gap between UCs and CSU systems at 1,5, 10 years? (McCay)
+* How does the relationship differ among UCs and CSUs? (Yahir)
+* Do salary differences between graduates from different colleges change depending on their major, the success or reputation of the college, or other factors? What is the relationship between college, major, and post-graduation salary? (Jillian)
+
+**To answer these questions we need:**
+
+*
+
+## Trajectories & Paths
+
+* How do salaries compare between different college majors? Does the difference in salary correlate with differences in industries and career opportunities? (Jillian)
+* What does the trajectories of faculty salaries vs alumni salaries compare over their tenure by department? (McCay)
+* Is it have been more lucrative to be a Teacher or an Industry by department? (McCay)
+* For a given program, how many students go back to research/academia? (Weston)
+* Do salaries for college graduates and teachers accurately correlate with inflation rates, or is the gap between their earnings getting larger over time? (Jillian)
+
+**To answer these questions we need:**
+
+*
+
+## Relational Analysis
+
+* How does the relationship between faculty compensation and graduate earnings differ across the different majors in California? (Business vs CS etc) (Yahir)
+* Do higher-paid faculty cohorts (Comparing CSUs & UCs by department) correlate with steeper salarie trajectories for their alums at the say 5, 10 year marks? (McCay)
+* What are student/faculty correlated with? What are the statistically significant and insignificant predictors of faculty salary? (Weston)
+* Depending on weather you might do Teaching or Industry, how long till you pay off your degree? (Cost of attendance data data) (McCay)
+
+**To answer these questions we need:**
+
+*
+ 
