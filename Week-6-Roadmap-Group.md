@@ -170,7 +170,7 @@ Questions to answer 🤔
 * How does the relationship between faculty compensation and graduate earnings differ across the different majors in California? (Business vs CS etc) (Yahir)
 * Do higher-paid faculty cohorts (Comparing CSUs & UCs by department) correlate with steeper salarie trajectories for their alums at the say 5, 10 year marks? (McCay)
 * What are student/faculty correlated with? What are the statistically significant and insignificant predictors of faculty salary? (Weston)
-* Depending on weather you might do Teaching or Industry, how long till you pay off your degree? (Cost of attendance data data) (McCay)
+* Depending on whether you might do Teaching or Industry, how long till you pay off your degree? (Cost of attendance data data) (McCay)
 
 **To answer these questions we need:**
 
