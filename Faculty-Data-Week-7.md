@@ -96,7 +96,7 @@ Below is the schema for the CSUs, they will require some column cleaning before 
 | title| STR    |  TitleName  |
 | department  | STR    |  DepartmentName   |
 | school  | STR    |  University   |
-| major | STR    |  Major or <NA>|
+| major | STR    |  Major or Null|
 
 #### San Francisco State University: 687 entries in sfsu_cleaned.parquet
 | Column    | Type | How it is formatted in the parquet |
