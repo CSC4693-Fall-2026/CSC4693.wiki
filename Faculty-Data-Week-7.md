@@ -88,7 +88,7 @@ Web scraped faculty information using sources below. You can find parquets in th
 ## CSU Schema
 Below is the schema for the CSUs, they will require some column cleaning before you are able to join. We have tried to indicate ones that will need particular cleaning. Any year that is listed is the start year of the faculty, even if the column names are different. Some parquets have just professors, some have other faculty as well (electricians, librarians, etc.), this will need cleaning once they are all combined. You can likely reuse a lot of the code that we did to clean our UC dataset.
 
-####CSU Schema:
+### CSU Schema:
 
 | Column    | Type | How it is formatted in the parquet |
 | -------- | ------- | ------- |
