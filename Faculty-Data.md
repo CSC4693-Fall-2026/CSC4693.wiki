@@ -1,4 +1,5 @@
-# Current State Of Faculty Data (Updated 9/21/2026)
+# Faculty Data Updated 9/21/2026 
+Current State in [Faculty Data Week 7](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Faculty-Data-Week-7)
 
 Currently accounting for **11** schools and **56,124** faculty
 
