@@ -150,40 +150,49 @@ Below is the schema for the CSUs, they will require some column cleaning before 
 | school  | STR    |  California State University, Fresno   |
 
 
-#### CSU Northridge
+#### CSU Northridge: 1091 entries
 | Column    | Type | How it is formatted in the parquet |
-| -------- | ------- | ------- |
 | name  | STR    |  First Last   |
+| title| STR    |  TitleName  |
 | department  | STR    |  DepartmentName   |
-| school  | STR    |  California State University, Northridge   |
+| school  | STR    |  California State University, Northridge     |
+| major | STR    |  Major or Null|
 
-#### CSU Los Angeles
-| Column    | Type | How it is formatted in the parquet |
-| -------- | ------- | ------- |
-| name  | STR    |  First Last   |
-| department  | STR    |  DepartmentName   |
-| school  | STR    |  California State University, Los Angeles  |
 
-#### CSU Long Beach
+#### CSU Los Angeles: 480 entries
 | Column    | Type | How it is formatted in the parquet |
 | -------- | ------- | ------- |
 | name  | STR    |  First Last   |
+| title| STR    |  TitleName  |
 | department  | STR    |  DepartmentName   |
-| school  | STR    |  California State University, Long Beach   |
+| school  | STR    |  California State University, Los Angeles      |
+| major | STR    |  Major or Null|
 
-#### CSU Bakersfield
-| Column    | Type | How it is formatted in the parquet |
-| -------- | ------- | ------- |
-| name  | STR    |  First Last   |
-| department  | STR    |  DepartmentName   |
-| school  | STR    |  California State University, Bakersfield   |
 
-#### CSU Channel Islands
+#### CSU Long Beach: 1840 entries
 | Column    | Type | How it is formatted in the parquet |
 | -------- | ------- | ------- |
 | name  | STR    |  First Last   |
+| title| STR    |  TitleName  |
 | department  | STR    |  DepartmentName   |
-| school  | STR    |  California State University, Channel Islands   |
+| school  | STR    |  California State University, Long Beach      |
+| major | STR    |  Major or Null|
+
+#### CSU Bakersfield: 498 entries
+| Column    | Type | How it is formatted in the parquet |
+| -------- | ------- | ------- |
+| name  | STR    |  First Last   |
+| title| STR    |  TitleName  |
+| department  | STR    |  DepartmentName   |
+| school  | STR    |  California State University, Bakersfield |
+| major | STR    |  Major or Null|
+
+#### CSU Channel Islands: 461 entries
+| name  | STR    |  First Last   |
+| title| STR    |  TitleName  |
+| department  | STR    |  DepartmentName   |
+| school  | STR    |  California State University, Channel Islands    |
+| major | STR    |  Major or Null|
 
 #### Humboldt: 586 entries in humboldt_cleaned.parquet
 | Column    | Type | How it is formatted in the parquet |
