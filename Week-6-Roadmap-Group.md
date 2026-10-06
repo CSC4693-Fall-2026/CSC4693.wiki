@@ -1,4 +1,7 @@
 # Questions We Have 🧐
+
+<img width="1920" height="1080" alt="CSC-4693-Roadmap-Week-6" src="https://github.com/user-attachments/assets/30cb0b39-d754-4059-9bbe-87120adf80a4" />
+
 # Re-Ordered and Categorized
 
 ## Data Validation, Outliers & External Benchmarks
