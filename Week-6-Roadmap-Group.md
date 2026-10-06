@@ -218,9 +218,9 @@ Jee wizz this school stuff is super expensive, depending on what track I go, tea
 
 **To answer these questions we need:**
 
-* **Faculty** 
-* **Student** campus, salaries, counts
-* **Other** summary statistics (for CSU vs UC campuses)
+* **Faculty** campus, university system (UC / CSU), department, salaries, count, job titles
+* **Student** campus, university system (UC / CSU), department (CIP code), earnings, years after graduation, counts
+* **Other** summary statistics (by campus/systems), possible locations / cost of living
 
 ## Trajectories & Paths
 
@@ -232,9 +232,9 @@ Jee wizz this school stuff is super expensive, depending on what track I go, tea
 
 **To answer these questions we need:**
 
-* **Faculty** 
-* **Student** 
-* **Other** 
+* **Faculty** department, campus, salaries, job titles, years employed
+* **Student** department, campus, earnngs (1,5,10 years), graduation cohort, industry working in, graduate counts
+* **Other** inflation, cost of living
 
 ## Relational Analysis
 
@@ -246,8 +246,8 @@ Jee wizz this school stuff is super expensive, depending on what track I go, tea
 **To answer these questions we need:**
 
 * **Faculty** campus, salaries, departments, location, counts, department sizes
-* **Student** 
-* **Other** 
+* **Student** campus, system (UC / CSU), department, earnings, graduate cohort, counts
+* **Other** tuition costs, inflation, cost of living, external factors?
 
 ---
 
