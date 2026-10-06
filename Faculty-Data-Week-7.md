@@ -230,6 +230,20 @@ Below is the schema for the CSUs, they will require some column cleaning before 
 | school  | STR    |  CSU San Bernardino   |
 | major | STR    |  <NA> |
 
+
+Documentation for CSC 4693 
+
+- Filtered out base_pay = 0
+- Filtered out all duplicates in transparent California
+- Filtered out extra duplicates in csu data
+
+Results of scraping:
+- Jo Archibald != Josephine Archibald
+- Joice Chang just wasn’t scraped from website but every other one was 
+- Person worked at CSU only in 2024 for but csu scraping gets 2026 data
+- Seems like a lot of retired professors 
+
+
 #### Missing
 - MB
 - San Jose
@@ -237,6 +251,7 @@ Below is the schema for the CSUs, they will require some column cleaning before 
 - San Marcos
 - San Diego
 - Fullerton
+
 
 #### Needs Update / Additional Info
 
