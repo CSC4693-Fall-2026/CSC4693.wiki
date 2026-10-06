@@ -28,8 +28,6 @@
 
 ## System Comparisons 
 
-* What is the compensation gap between UCs and CSU systems at 1,5, 10 years? (McCay)
-* How does the relationship differ among UCs and CSUs? (Yahir)
 * Do salary differences between graduates from different colleges change depending on their major, the success or reputation of the college, or other factors? What is the relationship between college, major, and post-graduation salary? (Jillian)
 
 **To answer these questions we need:**
@@ -54,7 +52,6 @@
 
 ## Relational Analysis
 
-* How does the relationship between faculty compensation and graduate earnings differ across the different majors in California? (Business vs CS etc) (Yahir)
 * Do higher-paid faculty cohorts (Comparing CSUs & UCs by department) correlate with steeper salarie trajectories for their alums at the say 5, 10 year marks? (McCay)
 * What are student/faculty correlated with? What are the statistically significant and insignificant predictors of faculty salary? (Weston)
 * Depending on whether you might do Teaching or Industry, how long till you pay off your degree? (Cost of attendance data data) (McCay)
