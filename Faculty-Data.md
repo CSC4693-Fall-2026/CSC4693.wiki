@@ -177,6 +177,32 @@ The sources were very different when scraping, and our group did not fully agree
 | department  | STR    |  DepartmentName   |
 | school  | STR    |  California State University, Channel Islands   |
 
+#### San Diego State University
+| Column    | Type | How it is formatted in the parquet |
+| -------- | ------- | ------- |
+| name  | STR    |  First Last   |
+| title| STR    |  TitleName  |
+| department  | STR    |  DepartmentName   |
+| school  | STR    |  San Diego State University   |
+| major | STR    |  Null |
+
+#### CSU Fullerton
+| Column    | Type | How it is formatted in the parquet |
+| -------- | ------- | ------- |
+| name  | STR    |  First Last   |
+| title| STR    |  TitleName  |
+| department  | STR    |  DepartmentName   |
+| school  | STR    |  California State University, Fullerton   |
+| major | STR    |  Null |
+
+#### CSU San Marcos
+| Column    | Type | How it is formatted in the parquet |
+| -------- | ------- | ------- |
+| name  | STR    |  First Last   |
+| title| STR    |  TitleName  |
+| department  | STR    |  DepartmentName   |
+| school  | STR    |  California State University San Marcos   |
+| major | STR    |  Null |
 
 #### Missing
 - Humboldt
@@ -186,9 +212,6 @@ The sources were very different when scraping, and our group did not fully agree
 - Stanislaus
 - San Bernadino
 - Pomona
-- San Marcos
-- San Diego
-- Fullerton
 
 #### Needs Update / Additional Info
 
