@@ -230,6 +230,32 @@ Below is the schema for the CSUs, they will require some column cleaning before 
 | school  | STR    |  CSU San Bernardino   |
 | major | STR    |  <NA> |
 
+#### San Diego State University
+| Column    | Type | How it is formatted in the parquet |
+| -------- | ------- | ------- |
+| name  | STR    |  First Last   |
+| title| STR    |  TitleName  |
+| department  | STR    |  DepartmentName   |
+| school  | STR    |  San Diego State University   |
+| major | STR    |  Null |
+
+#### CSU Fullerton
+| Column    | Type | How it is formatted in the parquet |
+| -------- | ------- | ------- |
+| name  | STR    |  First Last   |
+| title| STR    |  TitleName  |
+| department  | STR    |  DepartmentName   |
+| school  | STR    |  California State University, Fullerton   |
+| major | STR    |  Null |
+
+#### CSU San Marcos
+| Column    | Type | How it is formatted in the parquet |
+| -------- | ------- | ------- |
+| name  | STR    |  First Last   |
+| title| STR    |  TitleName  |
+| department  | STR    |  DepartmentName   |
+| school  | STR    |  California State University San Marcos   |
+| major | STR    |  Null |
 
 Documentation for CSC 4693 
 
@@ -248,9 +274,6 @@ Results of scraping:
 - MB
 - San Jose
 - Stanislaus
-- San Marcos
-- San Diego
-- Fullerton
 
 
 #### Needs Update / Additional Info
