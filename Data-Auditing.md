@@ -56,7 +56,14 @@ To see what filters are used review the following python notebook: [Filter & Sor
 
 ## Issues, Methodology, & Data Collection Notes
 
-* xyz
+
+* All current data from the UC's was obtained via a California Public Records Act (CPRA) filing McCay filed on 9/16/26 as of 9/21/26 the CSUs have not responded. They only had department data for after 2013 hence why we are not doing 2013-2024 as opposed to the records that Transparent California had. 
+
+**Note of Tenure and Hire Year Tracking**
+
+* Because explicit original hire dates were unavailable in the current raw data, faculty tenures are measured starting from **2014**
+    * This ensures that "Year 1" salaries reflect and actual initial year of employment observed in the time frame rather than the first observation of an existing employee.
+    * The consequence of doing this is we lose a lot of data points on everyone who was hired before 2014. 
 
 
 # Student (10/12/26)
