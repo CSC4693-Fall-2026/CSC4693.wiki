@@ -33,25 +33,25 @@ These are the current department buckets we are using. These are and should be s
 *Note from the UC data alone there existed over 4000 unique departments so distilling is very necessary.*
 
 * Engineering 
-    * Currently accounts for **(x departments)**
+    * Currently accounts for **(98 departments)**
 * Computer Science
-    * Currently accounts for **(x departments)**
+    * Currently accounts for **(28 departments)**
 * Science & Mathematics
-    * Currently accounts for **(x departments)**
+    * Currently accounts for **(174 departments)**
 * Medicine & Heath Sciences
-    * Currently accounts for **( departments)**
+    * Currently accounts for **(826 departments)**
 * Business, Economics & Finance
-    * Currently accounts for **(x departments)**
+    * Currently accounts for **(22 departments)**
 * Agriculture, Food & Animal
-    * Currently accounts for **(x departments)**
+    * Currently accounts for **(19 departments)**
 * Architecture & Environmental Design
-    * Currently accounts for **(x departments)**
+    * Currently accounts for **(23 departments)**
 * Humanities & Languages
-    * Currently accounts for **(x departments)**
+    * Currently accounts for **(220 departments)**
 * Social Sciences & Communication
-    * Currently accounts for **(x departments)**
+    * Currently accounts for **(85 departments)**
 * Education & Public Administration
-    * Currently accounts for **(x departments)**
+    * Currently accounts for **(42 departments)**
 
 To see what filters are used review the following python notebook: [Filter & Sort Notebook](https://github.com/CSC4693-Fall-2026/CSC4693/blob/main/Faculty/filter_and_sort.ipynb)
 
