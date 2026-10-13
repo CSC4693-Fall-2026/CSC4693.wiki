@@ -24,7 +24,7 @@ The dataset we are building for the faculty salary contains the following column
 | overtime_pay | INT | faculty overtime compensation. |
 | other_pay | INT | Additional stipends, bonuses, or other compensation. |
 
-Raw data and parquets can be found at the following [Google Drive](https://drive.google.com/drive/folders/1JIC3yfQ-2-siGTgWW8LAvi-2jwqDDESW?usp=drive_link)
+Raw data and parquets can be found at the following [Google Drive](https://drive.google.com/drive/folders/1JIC3yfQ-2-siGTgWW8LAvi-2jwqDDESW?usp=drive_link) (To be updated)
 
 ## Department Buckets
 
