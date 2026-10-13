@@ -73,6 +73,10 @@ To see what filters are used review the following python notebook: [Filter & Sor
     * Most notability **Education & Public Administration**, **Social Science & Communication vs Humanities & Languages**, **Agriculture, Food & Animal vs Science & Mathematics**
     * Each of these contain many fields that do not belong in that group, should be separated, and is unclear what field they belong to.
 
+<img width="1584" height="620" alt="image" src="https://github.com/user-attachments/assets/ebb785ae-4d7f-4afe-b11f-34f87fc7dd74" />
+<img width="1584" height="620" alt="image" src="https://github.com/user-attachments/assets/67ca4f23-99c1-4701-9b12-e2bb6a635c11" />
+<img width="1584" height="620" alt="image" src="https://github.com/user-attachments/assets/a332676e-91cb-4784-b9db-48e5ce2ab1cc" />
+
 
 # Student (10/12/26)
 
