@@ -86,25 +86,25 @@ The dataset we are building for the faculty salary contains the following column
 ## Department/Major Buckets
 
 * Engineering 
-    * Currently accounts for **(x departments)**
+    * Currently accounts for **(30 departments)**
 * Computer Science
-    * Currently accounts for **(x departments)**
+    * Currently accounts for **(15 departments)**
 * Science & Mathematics
-    * Currently accounts for **(x departments)**
+    * Currently accounts for **(36 departments)**
 * Medicine & Heath Sciences
-    * Currently accounts for **( departments)**
+    * Currently accounts for **(26 departments)**
 * Business, Economics & Finance
-    * Currently accounts for **(x departments)**
+    * Currently accounts for **(14 departments)**
 * Agriculture, Food & Animal
-    * Currently accounts for **(x departments)**
+    * Currently accounts for **(24 departments)**
 * Architecture & Environmental Design
-    * Currently accounts for **(x departments)**
+    * Currently accounts for **(10 departments)**
 * Humanities & Languages
-    * Currently accounts for **(x departments)**
+    * Currently accounts for **(64 departments)**
 * Social Sciences & Communication
-    * Currently accounts for **(x departments)**
+    * Currently accounts for **(28 departments)**
 * Education & Public Administration
-    * Currently accounts for **(x departments)**
+    * Currently accounts for **(14 departments)**
 
 
 ## Issues, Methodology, & Data Collection Notes
