@@ -1,0 +1,98 @@
+## Purpose
+
+The purpose of this page is to keep an active record of the current state of the data. This is also a place to note issues with the data regarding source, collection method, and any important notes regarding how the data is.
+
+Please update the date whenever you add to this page.
+
+# Faculty (10/12/26)
+
+## Shape and Schema of the Faculty Data
+
+The dataset we are building for the faculty salary contains the following columns.
+
+| Column    | Type | Description |
+| -------- | ------- | ------- |
+| year  | INT    |  The reporting year of the record (currently ranging from 2013 to 2024).   |
+| campus | STR     | The specific university campus (e.g., "santa cruz", "berkeley", etc.).    |
+| first_name    | STR    | Faculty member's first name.   |
+| last_name  |  STR  | Faculty member's last name.   |
+| title_name  |  STR  |  Faculties listed staff title.  |
+| original_department |  STR  | Raw faculty department data. |
+| department |  STR  | Standardized faculty department bucket. (see below) |
+| base_pay | INT | Base faculty salary. |
+| gross_pay | INT | Total faculty compensation. |
+| overtime_pay | INT | faculty overtime compensation. |
+| other_pay | INT | Additional stipends, bonuses, or other compensation. |
+
+Raw data and parquets can be found at the following [Google Drive](https://drive.google.com/drive/folders/1JIC3yfQ-2-siGTgWW8LAvi-2jwqDDESW?usp=drive_link)
+
+## Department Buckets
+
+These are the current department buckets we are using. These are and should be subject to change/auditing in the future.
+
+*Note from the UC data alone there existed over 4000 unique departments so distilling is very necessary.*
+
+* Engineering 
+    * Currently accounts for **(x departments)**
+* Computer Science
+    * Currently accounts for **(x departments)**
+* Science & Mathematics
+    * Currently accounts for **(x departments)**
+* Medicine & Heath Sciences
+    * Currently accounts for **( departments)**
+* Business, Economics & Finance
+    * Currently accounts for **(x departments)**
+* Agriculture, Food & Animal
+    * Currently accounts for **(x departments)**
+* Architecture & Environmental Design
+    * Currently accounts for **(x departments)**
+* Humanities & Languages
+    * Currently accounts for **(x departments)**
+* Social Sciences & Communication
+    * Currently accounts for **(x departments)**
+* Education & Public Administration
+    * Currently accounts for **(x departments)**
+
+To see what filters are used review the following python notebook: [Filter & Sort Notebook](https://github.com/CSC4693-Fall-2026/CSC4693/blob/main/Faculty/filter_and_sort.ipynb)
+
+## Issues or Methodology & Data Collection Notes
+
+* xyz
+
+
+# Student (10/12/26)
+
+## Shape and Schema of the Student Data
+
+The dataset we are building for the faculty salary contains the following columns.
+
+| Column    | Type | Description |
+| -------- | ------- | ------- |
+
+## Department/Major Buckets
+
+* Engineering 
+    * Currently accounts for **(x departments)**
+* Computer Science
+    * Currently accounts for **(x departments)**
+* Science & Mathematics
+    * Currently accounts for **(x departments)**
+* Medicine & Heath Sciences
+    * Currently accounts for **( departments)**
+* Business, Economics & Finance
+    * Currently accounts for **(x departments)**
+* Agriculture, Food & Animal
+    * Currently accounts for **(x departments)**
+* Architecture & Environmental Design
+    * Currently accounts for **(x departments)**
+* Humanities & Languages
+    * Currently accounts for **(x departments)**
+* Social Sciences & Communication
+    * Currently accounts for **(x departments)**
+* Education & Public Administration
+    * Currently accounts for **(x departments)**
+
+
+## Issues or Methodology & Data Collection Notes
+
+* xyz
