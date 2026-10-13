@@ -30,7 +30,6 @@ Raw data and parquets can be found at the following [Google Drive](https://drive
 
 These are the current department buckets we are using. These are and should be subject to change/auditing in the future.
 
-*Note from the UC data alone there existed over 4000 unique departments so distilling is very necessary.*
 
 * Engineering 
     * Currently accounts for **(98 departments)**
