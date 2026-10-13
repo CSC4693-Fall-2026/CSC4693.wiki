@@ -64,6 +64,14 @@ To see what filters are used review the following python notebook: [Filter & Sor
 * Because explicit original hire dates were unavailable in the current raw data, faculty tenures are measured starting from **2014**
     * This ensures that "Year 1" salaries reflect and actual initial year of employment observed in the time frame rather than the first observation of an existing employee.
     * The consequence of doing this is we lose a lot of data points on everyone who was hired before 2014. 
+    * A further issue with doing this is it disregards cohort sizes.
+
+**Issues with current buckets and bucketing logic**
+
+* Currently the logic to filter by full time faculty is pretty faulty and makes for a lot of false positives and false negatives.
+* The ILIKE case matching method currently is not very accurate with majors over all and there is not a clear separation for some groups.
+    * Most notability **Education & Public Administration**, **Social Science & Communication vs Humanities & Languages**, **Agriculture, Food & Animal vs Science & Mathematics**
+    * Each of these contain many fields that do not belong in that group, should be separated, and is unclear what field they belong to.
 
 
 # Student (10/12/26)
