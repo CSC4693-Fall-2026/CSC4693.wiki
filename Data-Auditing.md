@@ -55,7 +55,7 @@ These are the current department buckets we are using. These are and should be s
 
 To see what filters are used review the following python notebook: [Filter & Sort Notebook](https://github.com/CSC4693-Fall-2026/CSC4693/blob/main/Faculty/filter_and_sort.ipynb)
 
-## Issues or Methodology & Data Collection Notes
+## Issues, Methodology, & Data Collection Notes
 
 * xyz
 
@@ -93,6 +93,6 @@ The dataset we are building for the faculty salary contains the following column
     * Currently accounts for **(x departments)**
 
 
-## Issues or Methodology & Data Collection Notes
+## Issues, Methodology, & Data Collection Notes
 
 * xyz
