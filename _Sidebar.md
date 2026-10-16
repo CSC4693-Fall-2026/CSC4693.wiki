@@ -7,8 +7,8 @@
 
 ## Project Management
 
-- [Project Outline]()
-- [Project Roadmap]()
+- [Project Outline](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Project-Outline)
+- [Project Roadmap](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Week-6-Roadmap-Group)
 - [Creating Issues](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Creating-Issues)
 - [Testing Guidelines](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Testing-Guidelines)
 
