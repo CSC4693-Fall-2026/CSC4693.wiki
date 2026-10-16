@@ -1,5 +1,4 @@
-# Faculty Data Updated 9/21/2026 
-Current State in [Faculty Data Week 7](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Faculty-Data-Week-7)
+# Faculty Data Updated 10/16/2026 
 
 Currently accounting for **11** schools and **56,124** faculty
 
@@ -80,25 +79,37 @@ Web scraped faculty information using sources below. You can find parquets in th
 - Sacramento: https://catalog.csus.edu/faculty-directory/
 - East Bay: https://www.csueastbay.edu/directory/profiles/bycollege.html
 - Fresno: https://directory.fresnostate.edu/
+- San Bernadino: https://www.csusb.edu/campus-directory
+- Pomona: https://www.cpp.edu/faculty/index-new.shtml
+- Humboldt: https://www.humboldt.edu/its/directory
+- Sonoma: https://ldaps.sonoma.edu/fasd/
 
 - CSUN, CSULA, CSULB, CSUCI, and CSUB: [All data scraping links are in the Colab Notebook in the Data Scrapers folder in Faculty](https://github.com/CSC4693-Fall-2026/CSC4693/blob/main/Faculty/data_scrapers/csu_data_scraper-3.ipynb)
 
 
 ## CSU Schema
-The sources were very different when scraping, and our group did not fully agree on one schema. Additionally, some sources had additional data like hire date, that we felt should be included where possible. Below is the schema for the CSUs, they will require some column cleaning before you are able to join. We have tried to indicate ones that will need particular cleaning. Any year that is listed is the start year of the faculty, even if the column names are different. Some parquets have just professors, some have other faculty as well (electricians, librarians, etc.), this will need cleaning once they are all combined. You can likely reuse a lot of the code that we did to clean our UC dataset.
+Below is the schema for the CSUs, they will require some column cleaning before you are able to join. We have tried to indicate ones that will need particular cleaning. Any year that is listed is the start year of the faculty, even if the column names are different. Some parquets have just professors, some have other faculty as well (electricians, librarians, etc.), this will need cleaning once they are all combined. You can likely reuse a lot of the code that we did to clean our UC dataset.
 
-**Additionally, ensuring that the data is accurate with another set of eyes would be very appreciated.** 
+### CSU Schema:
 
-#### San Francisco State University
 | Column    | Type | How it is formatted in the parquet |
 | -------- | ------- | ------- |
 | name  | STR    |  First Last   |
-| title| STR    |  TitleName in DepartmentName  |
+| title| STR    |  TitleName  |
+| department  | STR    |  DepartmentName   |
+| school  | STR    |  University   |
+| major | STR    |  Major or Null|
+
+#### San Francisco State University: 687 entries in sfsu_cleaned.parquet
+| Column    | Type | How it is formatted in the parquet |
+| -------- | ------- | ------- |
+| name  | STR    |  First Last   |
+| title| STR    |  TitleName  |
 | department  | STR    |  DepartmentName   |
 | school  | STR    |  San Francisco State University   |
 | start_date  | STR    |  StartYear   |
 
-#### Chico State University
+#### Chico State University: 1468 entries in chico_cleaned.parquet
 | Column    | Type | How it is formatted in the parquet |
 | -------- | ------- | ------- |
 | name  | STR    |  First Last   |
@@ -116,12 +127,11 @@ The sources were very different when scraping, and our group did not fully agree
 | school  | STR    |  California State University, Dominguez Hills   |
 | year  | STR    |  StartYear   |
 
-#### CSU Sacramento
-#### CLEAN THIS ONE A BIT MORE ON THE NAME
+#### CSU Sacramento: 807 entries in sac_cleaned.parquet
 | Column    | Type | How it is formatted in the parquet |
 | -------- | ------- | ------- |
-| name  | STR    |  LAST, FIRST   |
-| title| STR    |  TitleName of DepartmentName   |
+| name  | STR    |  First Last   |
+| title| STR    |  TitleName  |
 | department  | STR    |  DepartmentName   |
 | school  | STR    |  California State University, Sacramento   |
 | start_date  | STR    |  StartYear   |
@@ -142,40 +152,85 @@ The sources were very different when scraping, and our group did not fully agree
 | school  | STR    |  California State University, Fresno   |
 
 
-#### CSU Northridge
+#### CSU Northridge: 1091 entries
 | Column    | Type | How it is formatted in the parquet |
-| -------- | ------- | ------- |
 | name  | STR    |  First Last   |
+| title| STR    |  TitleName  |
 | department  | STR    |  DepartmentName   |
-| school  | STR    |  California State University, Northridge   |
+| school  | STR    |  California State University, Northridge     |
+| major | STR    |  Major or Null|
 
-#### CSU Los Angeles
-| Column    | Type | How it is formatted in the parquet |
-| -------- | ------- | ------- |
-| name  | STR    |  First Last   |
-| department  | STR    |  DepartmentName   |
-| school  | STR    |  California State University, Los Angeles  |
 
-#### CSU Long Beach
+#### CSU Los Angeles: 480 entries
 | Column    | Type | How it is formatted in the parquet |
 | -------- | ------- | ------- |
 | name  | STR    |  First Last   |
+| title| STR    |  TitleName  |
 | department  | STR    |  DepartmentName   |
-| school  | STR    |  California State University, Long Beach   |
+| school  | STR    |  California State University, Los Angeles      |
+| major | STR    |  Major or Null|
 
-#### CSU Bakersfield
-| Column    | Type | How it is formatted in the parquet |
-| -------- | ------- | ------- |
-| name  | STR    |  First Last   |
-| department  | STR    |  DepartmentName   |
-| school  | STR    |  California State University, Bakersfield   |
 
-#### CSU Channel Islands
+#### CSU Long Beach: 1840 entries
 | Column    | Type | How it is formatted in the parquet |
 | -------- | ------- | ------- |
 | name  | STR    |  First Last   |
+| title| STR    |  TitleName  |
 | department  | STR    |  DepartmentName   |
-| school  | STR    |  California State University, Channel Islands   |
+| school  | STR    |  California State University, Long Beach      |
+| major | STR    |  Major or Null|
+
+#### CSU Bakersfield: 498 entries
+| Column    | Type | How it is formatted in the parquet |
+| -------- | ------- | ------- |
+| name  | STR    |  First Last   |
+| title| STR    |  TitleName  |
+| department  | STR    |  DepartmentName   |
+| school  | STR    |  California State University, Bakersfield |
+| major | STR    |  Major or Null|
+
+#### CSU Channel Islands: 461 entries
+| name  | STR    |  First Last   |
+| title| STR    |  TitleName  |
+| department  | STR    |  DepartmentName   |
+| school  | STR    |  California State University, Channel Islands    |
+| major | STR    |  Major or Null|
+
+#### Humboldt: 586 entries in humboldt_cleaned.parquet
+| Column    | Type | How it is formatted in the parquet |
+| -------- | ------- | ------- |
+| name  | STR    |  First Last   |
+| title| STR    |  TitleName  |
+| department  | STR    |  DepartmentName   |
+| school  | STR    |  Cal Poly Humboldt   |
+| major | STR    |  <NA> |
+
+#### Sonoma: 392 entries in sonoma_cleaned.parquet
+| Column    | Type | How it is formatted in the parquet |
+| -------- | ------- | ------- |
+| name  | STR    |  First Last   |
+| title| STR    |  TitleName  |
+| department  | STR    |  DepartmentName   |
+| school  | STR    |  Sonoma State University   |
+| major | STR    |  <NA> |
+
+#### Pomona: 817 entries in pomona_cleaned.parquet
+| Column    | Type | How it is formatted in the parquet |
+| -------- | ------- | ------- |
+| name  | STR    |  First Last   |
+| title| STR    |  TitleName  |
+| department  | STR    |  DepartmentName   |
+| school  | STR    |  Cal Poly Pomona   |
+| major | STR    |  <NA> |
+
+#### CSU San Bernardino: 1165 entries in sanbern_cleaned.parquet
+| Column    | Type | How it is formatted in the parquet |
+| -------- | ------- | ------- |
+| name  | STR    |  First Last   |
+| title| STR    |  TitleName  |
+| department  | STR    |  DepartmentName   |
+| school  | STR    |  CSU San Bernardino   |
+| major | STR    |  <NA> |
 
 #### San Diego State University
 | Column    | Type | How it is formatted in the parquet |
@@ -204,14 +259,24 @@ The sources were very different when scraping, and our group did not fully agree
 | school  | STR    |  California State University San Marcos   |
 | major | STR    |  Null |
 
+Documentation for CSC 4693 
+
+- Filtered out base_pay = 0
+- Filtered out all duplicates in transparent California
+- Filtered out extra duplicates in csu data
+
+Results of scraping:
+- Jo Archibald != Josephine Archibald
+- Joice Chang just wasn’t scraped from website but every other one was 
+- Person worked at CSU only in 2024 for but csu scraping gets 2026 data
+- Seems like a lot of retired professors 
+
+
 #### Missing
-- Humboldt
-- Sonoma
 - MB
 - San Jose
 - Stanislaus
-- San Bernadino
-- Pomona
+
 
 #### Needs Update / Additional Info
 
@@ -219,4 +284,3 @@ The sources were very different when scraping, and our group did not fully agree
 # Other Data Resources
 - [OpenPayrolls's University and College Employee Salaries](https://openpayrolls.com/university-college) (Potential Secondary Source)
 - [AAUP's FCS FT Faculty Salaries](https://data.aaup.org/fcs-ft-faculty-salaries/) (Lacks individual data)
-
