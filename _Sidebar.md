@@ -14,7 +14,7 @@
 
 ## Data
 
-- [Data Audit](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Data-Auditing)
+- [Data Status](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Data-Status)
 - [Faculty Data](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Faculty-Data)
 - [Student Data]()
 - [Steel Thread Report](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Steel-Thread-Report)
