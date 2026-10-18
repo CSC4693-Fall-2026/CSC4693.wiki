@@ -4,6 +4,7 @@
 - [Getting Started](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Getting-Started)
 - [AI Policy](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/AI-Policy)
 - [Meeting Minutes](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Meeting-Minutes)
+- [Google Drive Documentation](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Google-Drive-Documentation)
 
 ## Project Management
 
