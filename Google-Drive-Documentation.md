@@ -9,7 +9,7 @@ CSC4693
 					|- Department
 					|- Title
 				|- Some can include, start_year, year, or major
-			|-**csu_bucket_pay_stats_by_year_campus_2013-2024.parquet**
+			|- **csu_bucket_pay_stats_by_year_campus_2013-2024.parquet**
 				|- Has 5 big stats for each campus, each year, per department
 				|- Created by: Kaitlyn Carrillo
 				|- Original File Creator: CSU_Pipeline.ipynb
