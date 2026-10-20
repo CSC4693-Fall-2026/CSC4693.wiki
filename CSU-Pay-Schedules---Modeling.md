@@ -24,11 +24,11 @@ Individual percentages may not sum to 100% due to rounding.
 
 ## How schedules can inform our data
 
-<img width="1630" height="787" alt="professorgraph" src="https://github.com/user-attachments/assets/fe45f6cc-8a4b-4eea-9050-c71984e284b1" />
-<img width="1630" height="787" alt="associategraph" src="https://github.com/user-attachments/assets/3d1d2343-b2e3-4a37-8687-8d147ba7e398" />
-<img width="1630" height="787" alt="assistantgraph" src="https://github.com/user-attachments/assets/ad183296-185e-4dc9-a56d-a93b11aaf0c3" />
-<img width="1630" height="787" alt="lecturergraph" src="https://github.com/user-attachments/assets/c3c2443c-1c85-4676-bf23-91808165e7e4" />
-<img width="1630" height="787" alt="instructorgraph" src="https://github.com/user-attachments/assets/28b05f06-0061-4b21-8e83-b9bc67326c46" />
+<img width="1000" height="600" alt="professorgraph" src="https://github.com/user-attachments/assets/fe45f6cc-8a4b-4eea-9050-c71984e284b1" />
+<img width="1000" height="600" alt="associategraph" src="https://github.com/user-attachments/assets/3d1d2343-b2e3-4a37-8687-8d147ba7e398" />
+<img width="1000" height="600" alt="assistantgraph" src="https://github.com/user-attachments/assets/ad183296-185e-4dc9-a56d-a93b11aaf0c3" />
+<img width="1000" height="600" alt="lecturergraph" src="https://github.com/user-attachments/assets/c3c2443c-1c85-4676-bf23-91808165e7e4" />
+<img width="1000" height="600" alt="instructorgraph" src="https://github.com/user-attachments/assets/28b05f06-0061-4b21-8e83-b9bc67326c46" />
 
 # Modeling
 
