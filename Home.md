@@ -72,6 +72,56 @@ CSC4693 (Google Drive Root)
 ### Repository Structure
 
 * todo
+│
+├── data/
+│   └── scrapes/
+│       └── Raw downloaded and scraped source data
+│
+├── processing/
+│   ├── join/
+│   │   ├── parquet_improvements.py
+│   │   └── Scripts for joining datasets together
+│   │
+│   ├── student/
+│   │   └── Data processing for student-related datasets
+│   │
+│   └── faculty/
+│       ├── csu/
+│       │   └── CSU-specific processing files
+│       │
+│       └── uc/
+│           └── UC-specific processing files
+│
+├── exploration/
+│   ├── student/
+│   │   └── Exploratory analysis of student data
+│   │
+│   └── faculty/
+│       └── Exploratory analysis of faculty data
+│
+├── viz/
+│   ├── output/
+│   │   └── Generated charts, figures, and visual outputs
+│   │
+│   └── scripts/
+│       └── Code used to create visualizations
+│
+└── tests/
+    └── Tests for data-processing and analysis scripts</span></code></pre><h2><span>Folder Overview</span></h2>
+Folder | Purpose
+-- | --
+data/ | Stores raw source data and scraped files.
+processing/join/ | Combines datasets; includes parquet_improvements.py.
+processing/student/ | Cleans and prepares student-related data.
+processing/faculty/ | Cleans and prepares faculty data, organized by CSU and UC sources.
+exploration/ | Contains exploratory analysis for student and faculty datasets.
+viz/ | Contains visualization scripts and their generated outputs.
+tests/ | Contains tests for the project’s scripts.
+::
+
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 
 
