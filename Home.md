@@ -9,7 +9,7 @@ Welcome to the central hub for the CSC 4693 capstone project. Our goal is to ana
 
 ## Quick Links
 
-* **Wiki & Policies:** [[How to Use the Wiki|Using-Wiki]] | [[AI Policy|AI-Policy]] | [[Meeting Minutes Index|Meeting-Minutes]]
+* **Wiki & Policies:** [[How to Use the Wiki|Using-Wiki]] | [[AI Policy|AI-Policy]] | [[Meeting Minutes|Meeting-Minutes]]
 * **Project Deliverables:** [Living Project Outline (SharePoint)](https://cpslo-my.sharepoint.com/:w:/g/personal/rbaweja_calpoly_edu/IQAs57NSzPAiSridoCDHpF6UAfZFq6WHwLPHHkIT3_tG0N4?e=sH9bFZ)
 * **Design & Roadmap:** [[Project Roadmap & Research Questions|Project-Roadmap]] | [[Data Journalism & Viz Research|Report-and-Viz-Research]]
 
