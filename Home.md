@@ -23,11 +23,11 @@ All raw datasets, intermediate outputs, and cleaned parquet files live on the Go
 ### Golden Datasets (`USE THIS DATA`)
 If you are building visualizations, running statistical tests, or drafting the report, **use the files in the `USE THIS DATA` folder first**:
 
-| File Name | System / Scope | Rows | Source Pipeline | Key Columns |
-| :--- | :--- | :---: | :--- | :--- |
-| **`Cleaned_uc_salaries_with_buckets_2013-2024.parquet`** | UC Faculty (2013–2024) | 246,254 | `UC_Pipeline.ipynb` | `Year`, `Campus`, `First_name`, `Last_name`, `Title_name`, `Original_Department`, `Department` (bucket), `Base_pay`, `Gross_pay`, `Overtime_pay`, `Other_pay` |
-| **`csu_depbucket_cleaned_joined_pay_2013-2024.parquet`** | CSU Faculty (2013–2024) | 72,066 | `CSU_Pipeline.ipynb` | `year_transparentCA`, `school`, `name`, `title`, `original_department`, `department` (bucket), `total_pay`, `base_pay`, `overtime_pay`, `other_pay` |
-| **`Student-earnings-with-buckets.parquet`** | CSU & UC Grads (2024 Scorecard) | 4,407 | `Student_pipeline.ipynb` | `Institution`, `Program`, `department` (bucket), `earn_mdn_1yr`, `earn_mdn_4yr`, `earn_mdn_5yr`, `earn_count_1yr`, `earn_count_4yr`, `earn_count_5yr` |
+| System / Scope | Rows | Source Pipeline | Key Columns |
+| :--- | :---: | :--- | :--- |
+| UC Faculty (2013–2024) | 246,254 | `UC_Pipeline.ipynb` | `Year`, `Campus`, `First_name`, `Last_name`, `Title_name`, `Original_Department`, `Department` (bucket), `Base_pay`, `Gross_pay`, `Overtime_pay`, `Other_pay` |
+| CSU Faculty (2013–2024) | 72,066 | `CSU_Pipeline.ipynb` | `year_transparentCA`, `school`, `name`, `title`, `original_department`, `department` (bucket), `total_pay`, `base_pay`, `overtime_pay`, `other_pay` |
+| CSU & UC Grads (2024 Scorecard) | 4,407 | `Student_pipeline.ipynb` | `Institution`, `Program`, `department` (bucket), `earn_mdn_1yr`, `earn_mdn_4yr`, `earn_mdn_5yr`, `earn_count_1yr`, `earn_count_4yr`, `earn_count_5yr` |
 
 ---
 
@@ -72,59 +72,5 @@ CSC4693 (Google Drive Root)
 ### Repository Structure
 
 * todo
-│
-├── data/
-│   └── scrapes/
-│       └── Raw downloaded and scraped source data
-│
-├── processing/
-│   ├── join/
-│   │   ├── parquet_improvements.py
-│   │   └── Scripts for joining datasets together
-│   │
-│   ├── student/
-│   │   └── Data processing for student-related datasets
-│   │
-│   └── faculty/
-│       ├── csu/
-│       │   └── CSU-specific processing files
-│       │
-│       └── uc/
-│           └── UC-specific processing files
-│
-├── exploration/
-│   ├── student/
-│   │   └── Exploratory analysis of student data
-│   │
-│   └── faculty/
-│       └── Exploratory analysis of faculty data
-│
-├── viz/
-│   ├── output/
-│   │   └── Generated charts, figures, and visual outputs
-│   │
-│   └── scripts/
-│       └── Code used to create visualizations
-│
-└── tests/
-    └── Tests for data-processing and analysis scripts</span></code></pre><h2><span>Folder Overview</span></h2>
-Folder | Purpose
--- | --
-data/ | Stores raw source data and scraped files.
-processing/join/ | Combines datasets; includes parquet_improvements.py.
-processing/student/ | Cleans and prepares student-related data.
-processing/faculty/ | Cleans and prepares faculty data, organized by CSU and UC sources.
-exploration/ | Contains exploratory analysis for student and faculty datasets.
-viz/ | Contains visualization scripts and their generated outputs.
-tests/ | Contains tests for the project’s scripts.
-::
-
-</body></html><!--EndFragment-->
-</body>
-</html>
-
-
-
-
 
 
