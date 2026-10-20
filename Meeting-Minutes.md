@@ -1,4 +1,4 @@
-Below are the compiled meeting minutes from previous courses:
+Below are the compiled meeting minutes from previous classes, update every Tuesday:
 
 | Date | Author | 
 | --- | --- |
