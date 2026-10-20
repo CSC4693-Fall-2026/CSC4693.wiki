@@ -2,6 +2,7 @@
 * [[Home|Home]]
 * [[How to Use the Wiki|Using-Wiki]]
 * [[AI Policy|AI-Policy]]
+* [[Meeting Minutes|Meeting-Minutes]]
 
 ### Data & Documentation
 * [[Data Status|Data-Status]]
