@@ -4,9 +4,10 @@
 * [[AI Policy|AI-Policy]]
 
 ### Data & Documentation
-* [[Data Dictionary & Drive|Data-Dictionary]]
+* [[Data Status|Data-Status]]
 * [[Faculty Data|Faculty-Data]]
 * [[Student Data|Student-Data]]
+* [[Data Dictionary & Drive|Data-Dictionary]]
 * [[Data Validation & QA|Data-Validation]]
 * [[External Data Sources|External-Data-Sources]]
 
