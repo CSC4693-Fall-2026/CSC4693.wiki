@@ -81,7 +81,6 @@ repository/
 │
 ├── processing/
 │   ├── join/
-│   │   ├── parquet_improvements.py
 │   │   └── Scripts for joining datasets together
 │   │
 │   ├── student/
