@@ -4,7 +4,7 @@ The purpose of this page is to keep an active record of the current state of the
 
 Please update the date whenever you add to this page.
 
-# Faculty (10/12/26)
+# Faculty (10/16/26)
 
 ## Shape and Schema of the Faculty Data
 
