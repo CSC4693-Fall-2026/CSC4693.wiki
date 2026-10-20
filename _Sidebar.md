@@ -3,6 +3,7 @@
 * [[How to Use the Wiki|Using-Wiki]]
 * [[AI Policy|AI-Policy]]
 * [[Meeting Minutes|Meeting-Minutes]]
+* [[CONTRIBUTING.md]]
 
 ### Data & Documentation
 * [[Data Status|Data-Status]]
