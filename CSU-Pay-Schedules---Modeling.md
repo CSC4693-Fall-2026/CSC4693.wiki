@@ -4,7 +4,7 @@
 
 ## Matching Pay Categories to the Data
 
-Matched on scraped title and transparent california job title. Job title was matched on first, usually this was Instructional Faculty which fell into the Class title Instructional Faculty AY but within that class title there were different ranges for Lecturer, Assistant Professor, Associate Professor, and Professor. Once job title was matched to class title, the scraped title was used to determine the range title. One issue with this is that all Lecturers just had lecturer in their name but a lecturer could fall into class A, B, C, or D. I arbitrarily selected class A for all lecturers which is the lowest salary range. 
+Matched on scraped title and transparent california job title. Job title was matched on first, usually this was Instructional Faculty which fell into the Class title Instructional Faculty AY but within that class title there were different ranges for Instructor, Assistant Professor, Associate Professor, and Professor. Once job title was matched to class title, the scraped title was used to determine the range title. One issue with this is that all Lecturers just had lecturer in their name but a lecturer could fall into class A, B, C, or D. I arbitrarily selected class A for all lecturers which is the lowest salary range. 
 
 Most CSU's had above a 90% match rate. However, CSU LA had just a 24.5% match rate. This was because most people in the CSU LA dataset have a scraped title that does not specify their rank so they could not be matched to a range title.
 
