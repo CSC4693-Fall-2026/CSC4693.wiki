@@ -72,5 +72,44 @@ CSC4693 (Google Drive Root)
 ### Repository Structure
 
 * todo
+```text
+repository/
+│
+├── data/
+│   └── scrapes/
+│       └── Raw downloaded and scraped source data
+│
+├── processing/
+│   ├── join/
+│   │   ├── parquet_improvements.py
+│   │   └── Scripts for joining datasets together
+│   │
+│   ├── student/
+│   │   └── Data processing for student-related datasets
+│   │
+│   └── faculty/
+│       ├── csu/
+│       │   └── CSU-specific processing files
+│       │
+│       └── uc/
+│           └── UC-specific processing files
+│
+├── exploration/
+│   ├── student/
+│   │   └── Exploratory analysis of student data
+│   │
+│   └── faculty/
+│       └── Exploratory analysis of faculty data
+│
+├── viz/
+│   ├── output/
+│   │   └── Generated charts, figures, and visual outputs
+│   │
+│   └── scripts/
+│       └── Code used to create visualizations
+│
+└── tests/
+    └── Tests for data-processing and analysis scripts
+```
 
 
