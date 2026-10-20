@@ -8,6 +8,21 @@ Matched on scraped title and transparent california job title. Job title was mat
 
 Most CSU's had above a 90% match rate. However, CSU LA had just a 24.5% match rate. This was because most people in the CSU LA dataset have a scraped title that does not specify their rank so they could not be matched to a range title.
 
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Assigned range | CSU records | % of all records
+-- | -- | --
+A | 4,119 | 37.24%
+Professor | 3,365 | 30.42%
+Associate Professor | 1,615 | 14.60%
+Assistant Professor | 1,197 | 10.82%
+Unmatched | 375 | 3.39%
+Instructor | 305 | 2.76%
+</body></html><!--EndFragment-->
+</body>
+</html>
+
 ## How schedules can inform our data
 
 <img width="1630" height="787" alt="professorgraph" src="https://github.com/user-attachments/assets/fe45f6cc-8a4b-4eea-9050-c71984e284b1" />
