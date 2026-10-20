@@ -71,7 +71,7 @@ CSC4693 (Google Drive Root)
 
 ### Repository Structure
 
-* todo
+* update as needed
 ```text
 repository/
 │
