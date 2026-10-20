@@ -95,6 +95,9 @@ repository/
 │           └── UC-specific processing files
 │
 ├── exploration/
+│   ├── output/
+│   │   └── Results from exploratory analysis
+│   │
 │   ├── student/
 │   │   └── Exploratory analysis of student data
 │   │
