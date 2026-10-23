@@ -26,8 +26,8 @@ Each group member is to look into 5 faculty members who are outliers with regard
 
 ### Lower Outlier Summary
 
-### Faculty 1:
-### Faculty 2:
-### Faculty 3:
-### Faculty 4:
-### Faculty 5:
+### Faculty 1: Kerry Nickols - CSU Northridge
+### Faculty 2: Richard Ford - California State University, Chico
+### Faculty 3: Ladawn Haws - California Statue University Chico
+### Faculty 4: Colleen Kirk - Cal Poly San Luis Obispo
+### Faculty 5: Joel Abraham - California State University, Fullerton
