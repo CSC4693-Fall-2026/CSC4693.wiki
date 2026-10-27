@@ -33,7 +33,7 @@ The dataset we are building for the faculty salary contains the following column
 | school | STR | The specific university campus or school name. |
 | name | STR | Full name of the employee or faculty member. |
 | title | STR | Official listed job or staff title. |
-| role | STR | Standardized or categorized role designation. |
+| role | STR | Standardized role bucket. |
 | original_department | STR | Raw department data as originally reported. |
 | department | STR | Standardized department bucket. |
 | base_pay | INT | Base salary compensation. |
