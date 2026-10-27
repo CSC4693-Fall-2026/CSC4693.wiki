@@ -11,6 +11,8 @@ From last week to this week the UC dataset has grown from **246,254** to **3,660
 This is the result of removing the filters from before, and has resulted in making the current department buckets either **3x** or **8x** in size. The amount of departments that are categorized has climbed over **10x** from under 600 to **5,934 categorized departments.** 
 
 <img width="395" height="407" alt="image" src="https://github.com/user-attachments/assets/3136e14f-7649-47a0-96a6-c5f035d39652" />
+<img width="1210" height="179" alt="image" src="https://github.com/user-attachments/assets/92f9bf12-712d-49b3-a453-53c5dfe3c075" />
+
 
 This should be handled and audited **ASAP** to make sure we can preserve our data integrity. I believe from 2 weeks ago, the department bucket quality issue should be addressed. (ie. Law and Teaching shouldnt be in the same bucket) These buckets should also be validated, at least twice.
 
