@@ -42,6 +42,9 @@ Of five randomly sampled faculty members who fell below their minimum CSU salary
 
 # Faculty Count Validation
 <img width="1018" height="1565" alt="image" src="https://github.com/user-attachments/assets/b6d00261-da80-4130-8b19-dac81fa0009e" />
+<img width="989" height="790" alt="faculty_count" src="https://github.com/user-attachments/assets/ffe80690-eec6-4062-924b-3556940c4b3d" />
+(via IPEDS data)
+<img width="990" height="590" alt="department_count" src="https://github.com/user-attachments/assets/77de5aad-44d1-47cd-9098-8a6d91a94b50" />
 <img width="1890" height="4014" alt="image-2" src="https://github.com/user-attachments/assets/729b5ddc-9e1d-47f0-8f79-71f3e62fa465" />
 
 
