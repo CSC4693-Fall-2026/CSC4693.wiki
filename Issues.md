@@ -24,3 +24,31 @@ The pipeline should be trimmed and streamlined. In theory this pipeline should c
 
 Intermediate parquet files do not need to be saved and when preforming data analysis most aggregation can be done on the fly with **data frames** and worked with inside a notebook removing the need to save more parquet files for later. 
 
+## Repository Structure
+
+The scope of what we are doing on this repo is pretty simple, we get data and we do stuff with it. I believe the repo structure should reflect that simplicity. Currently we have all of this:
+
+<img width="240" height="470" alt="image" src="https://github.com/user-attachments/assets/2086f7ac-2e98-4025-927d-efe8afeef913" /><img width="247" height="243" alt="image" src="https://github.com/user-attachments/assets/a14292f9-ff77-4d71-ae82-61b1a36ed28b" />
+
+Data is currently (10/26/26) being written to more than 3 different places. There is also no clear documentation of where everything should go and the wiki is almost constantly weeks out of date. 
+
+I propose a simple structure
+
+```
+CSC4693
+├── DATA/ 
+|   This folder would contain all the raw data, processed data, and visuals if you like
+|
+├── DATA_PIPELINE/ 
+|   This folder would contain the entire data pipeline feeding and taking from the data folder
+|
+├── RESEARCH&ANALYSIS/ 
+|    This folder can have all the notebook where we 
+|    analyze, research, and audit the data. 
+|    If there is an auditing issue go back to the data_pipeline and fix it :)
+|
+├── PROJECT
+|    This folder would contain anything related to our final product :)
+```
+
+
