@@ -51,4 +51,17 @@ CSC4693
 |    This folder would contain anything related to our final product :)
 ```
 
+Note: We should not be scared of deleting old work, we have version control so everything is still accessible after it is deleted. 
+
+
+## Documentation
+
+A lot of this wiki isn't being utilized :( 
+
+We were missing minutes for about a month, there is still no documentation of the current Student data. The homepage is out of date, a lot of pages are old or no longer relevant.
+
+**How to fix it**
+
+For this one, I recommend some form of enforcement through perhaps a project manager or just agreeing that we will follow a policy of updating documentation after each sprint before the Tuesday stand ups.
+
 
