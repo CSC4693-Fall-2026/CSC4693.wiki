@@ -2,6 +2,8 @@
 
 **Agenda:** Auditing, Data Pipeline, Repo Structure, and Documentation
 
+The purpose of this page is to document the issues McCay and Pranav found while auditing the data. We also discuss the solutions! (10/26/26)
+
 ## Auditing Issues
 
 From last week to this week the UC dataset has grown from **246,254** to **3,660,661** rows while CSU has gone from **72,066** to **148,284** rows. 
