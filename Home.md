@@ -25,8 +25,8 @@ If you are building visualizations, running statistical tests, or drafting the r
 
 | System / Scope | Rows | Source Pipeline | Key Columns |
 | :--- | :---: | :--- | :--- |
-| UC Faculty (2013–2024) | 246,254 | `UC_Pipeline.ipynb` | `Year`, `Campus`, `First_name`, `Last_name`, `Title_name`, `Original_Department`, `Department` (bucket), `Base_pay`, `Gross_pay`, `Overtime_pay`, `Other_pay` |
-| CSU Faculty (2013–2024) | 72,066 | `CSU_Pipeline.ipynb` | `year_transparentCA`, `school`, `name`, `title`, `original_department`, `department` (bucket), `total_pay`, `base_pay`, `overtime_pay`, `other_pay` |
+| UC Faculty (2013–2024) | 3,660,661 | `UC_Pipeline.ipynb` | `Year`, `Campus`, `First_name`, `Last_name`, `Title_name`, `Original_Department`, `Department` (bucket), `Base_pay`, `Gross_pay`, `Overtime_pay`, `Other_pay` |
+| CSU Faculty (2013–2024) | 148,284 | `CSU_Pipeline.ipynb` | `year_transparentCA`, `school`, `name`, `title`, `original_department`, `department` (bucket), `total_pay`, `base_pay`, `overtime_pay`, `other_pay` |
 | CSU & UC Grads (2024 Scorecard) | 4,407 | `Student_pipeline.ipynb` | `Institution`, `Program`, `department` (bucket), `earn_mdn_1yr`, `earn_mdn_4yr`, `earn_mdn_5yr`, `earn_count_1yr`, `earn_count_4yr`, `earn_count_5yr` |
 
 ---
