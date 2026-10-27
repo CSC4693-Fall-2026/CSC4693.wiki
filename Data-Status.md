@@ -18,6 +18,7 @@ The dataset we are building for the faculty salary contains the following column
 | first_name    | STR    | Faculty member's first name.   |
 | last_name  |  STR  | Faculty member's last name.   |
 | title_name  |  STR  |  Faculties listed staff title.  |
+| role | STR | Standardized role bucket. |
 | original_department |  STR  | Raw faculty department data. |
 | department |  STR  | Standardized faculty department bucket. (see below) |
 | base_pay | INT | Base faculty salary. |
