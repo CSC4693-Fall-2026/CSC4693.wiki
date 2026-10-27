@@ -36,9 +36,9 @@ Of five randomly sampled faculty members who fell below their minimum CSU salary
 ### Faculty 5: Joel Abraham - California State University, Fullerton
 
 # Distributions of Outliers
-<img width="2800" height="800" alt="image (1)" src="https://github.com/user-attachments/assets/788c26f7-b6e1-43d9-a0d4-745ddb4b6f2e" />
-<img width="2925" height="800" alt="image (2)" src="https://github.com/user-attachments/assets/87d32127-f97f-4c51-ae55-3501a3d240ab" />
-<img width="2675" height="800" alt="image (3)" src="https://github.com/user-attachments/assets/3b7c4762-ac47-4fdd-863d-48d17167f76e" />
+<img width="1800" height="700" alt="image (1)" src="https://github.com/user-attachments/assets/788c26f7-b6e1-43d9-a0d4-745ddb4b6f2e" />
+<img width="1800" height="700" alt="image (2)" src="https://github.com/user-attachments/assets/87d32127-f97f-4c51-ae55-3501a3d240ab" />
+<img width="1800" height="700" alt="image (3)" src="https://github.com/user-attachments/assets/3b7c4762-ac47-4fdd-863d-48d17167f76e" />
 
 # Faculty Count Validation
 <img width="1018" height="1565" alt="image" src="https://github.com/user-attachments/assets/b6d00261-da80-4130-8b19-dac81fa0009e" />
