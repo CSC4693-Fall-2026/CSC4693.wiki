@@ -22,7 +22,7 @@ The dataset we are building for the faculty salary contains the following column
 | department |  STR  | Standardized faculty department bucket. (see below) |
 | base_pay | INT | Base faculty salary. |
 | gross_pay | INT | Total faculty compensation. |
-| overtime_pay | INT | faculty overtime compensation. |
+| overtime_pay | INT | Overtime compensation. |
 | other_pay | INT | Additional stipends, bonuses, or other compensation. |
 
 **CSU**
