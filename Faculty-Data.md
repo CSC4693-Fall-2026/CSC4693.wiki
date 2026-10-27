@@ -30,25 +30,25 @@ After reviewing the research done by the [Academic Pay Lab](https://www.academic
 *Note from the UC data alone there existed over 4000 unique departments so distilling is very necessary.*
 
 * Engineering 
-    * Currently accounts for **(136 departments)**
+    * Currently accounts for **(191 departments)**
 * Computer Science
-    * Currently accounts for **(40 departments)**
+    * Currently accounts for **(80 departments)**
 * Science & Mathematics
-    * Currently accounts for **(258 departments)**
+    * Currently accounts for **(478 departments)**
 * Medicine & Heath Sciences
-    * Currently accounts for **(1,178 departments)**
+    * Currently accounts for **(2,329 departments)**
 * Business, Economics & Finance
-    * Currently accounts for **(32 departments)**
+    * Currently accounts for **(177 departments)**
 * Agriculture, Food & Animal
-    * Currently accounts for **(27 departments)**
+    * Currently accounts for **(63 departments)**
 * Architecture & Environmental Design
-    * Currently accounts for **(34 departments)**
+    * Currently accounts for **(118 departments)**
 * Humanities & Languages
-    * Currently accounts for **(342 departments)**
+    * Currently accounts for **(457 departments)**
 * Social Sciences & Communication
-    * Currently accounts for **(124 departments)**
+    * Currently accounts for **(340 departments)**
 * Education & Public Administration
-    * Currently accounts for **(58 departments)**
+    * Currently accounts for **(114 departments)**
 
 To see what filters are used review the following python notebook: [Filter & Sort Notebook](https://github.com/CSC4693-Fall-2026/CSC4693/blob/main/Faculty/filter_and_sort.ipynb)
 
