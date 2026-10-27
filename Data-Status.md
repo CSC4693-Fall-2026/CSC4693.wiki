@@ -10,6 +10,7 @@ Please update the date whenever you add to this page.
 
 The dataset we are building for the faculty salary contains the following columns.
 
+**UC**
 | Column    | Type | Description |
 | -------- | ------- | ------- |
 | year  | INT    |  The reporting year of the record (currently ranging from 2013 to 2024).   |
@@ -23,6 +24,22 @@ The dataset we are building for the faculty salary contains the following column
 | gross_pay | INT | Total faculty compensation. |
 | overtime_pay | INT | faculty overtime compensation. |
 | other_pay | INT | Additional stipends, bonuses, or other compensation. |
+
+**CSU**
+
+| Column | Type | Description |
+| -- | -- | -- |
+| year_transparentCA | INT | The reporting year of the record. |
+| school | STR | The specific university campus or school name. |
+| name | STR | Full name of the employee or faculty member. |
+| title | STR | Official listed job or staff title. |
+| role | STR | Standardized or categorized role designation. |
+| original_department | STR | Raw department data as originally reported. |
+| department | STR | Standardized department bucket. |
+| base_pay | INT | Base salary compensation. |
+| total_pay | INT | Total compensation received (gross pay). |
+| overtime_pay | INT | Overtime compensation. |
+| other_pay | INT | Additional pay, stipends, bonuses, or other compensation. |
 
 Raw data and parquets can be found at the following [Google Drive](https://drive.google.com/drive/folders/1JIC3yfQ-2-siGTgWW8LAvi-2jwqDDESW?usp=drive_link) (To be updated)
 
