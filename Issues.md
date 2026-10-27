@@ -1,5 +1,7 @@
 # Data Issues
 
+**Agenda:** Auditing, Data Pipeline, Repo Structure, and Documentation
+
 ## Auditing Issues
 
 From last week to this week the UC dataset has grown from **246,254** to **3,660,661** rows while CSU has gone from **72,066** to **148,284** rows. 
