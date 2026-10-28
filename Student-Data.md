@@ -7,10 +7,9 @@ Features:
 - Best suited for standardized comparisons across many schools and majors
 - Very accessible (Public downloadable datasets, API, good documentation / data dictionaries)
 
-Why not others:
-- **PSEO:** Does not include California
-- **CSU / UC Earnings:** Has 10-year horizons, but only summary statistics (no individual data rows)
-- **GSR (Cal Poly):** Limited scope + cannot access
+### Limitations of College Scorecard:
+- **Title IV Students**: The dataset only includes students who are considered Title IV students
+  - [See Definition for Title IV Students](https://www.congress.gov/crs-product/R43159)
 
 Scope:
 - California public universities (CSU / UC)
@@ -76,5 +75,10 @@ Data sources used:
   - Selected because it provides standardized institution and program level earnings data 
   - Covers California universities
   - Publicly downloadable and easier to process into a dataset
+
+Why not others:
+- **PSEO:** Does not include California
+- **CSU / UC Earnings:** Has 10-year horizons, but only summary statistics (no individual data rows)
+- **GSR (Cal Poly):** Limited scope + cannot access
 
 
