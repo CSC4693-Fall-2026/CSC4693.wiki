@@ -1,15 +1,14 @@
 ## **Current Documentation (Updated to Wk3 - Sean, Yahir, Jillian)**
 
 ### **Selected Source:** College Scorecard
+Data Documentation:
+- [Documentation for the specific source within College Scorecard we used](https://collegescorecard.ed.gov/data/data-documentation/)
+
 Features:
 - Provides earnings by institution, field of study, and credential level
 - Includes tuition, debt, completion rates, and other college characteristics
 - Best suited for standardized comparisons across many schools and majors
 - Very accessible (Public downloadable datasets, API, good documentation / data dictionaries)
-
-### Limitations of College Scorecard:
-- **Title IV Students**: The dataset only includes students who are considered Title IV students
-  - [See Definition for Title IV Students](https://www.congress.gov/crs-product/R43159)
 
 Scope:
 - California public universities (CSU / UC)
@@ -19,6 +18,9 @@ Data sources used:
 - `Most-Recent-Cohorts-Institution.csv`
 - `CW2024_prelim.xlsx` CSU / UC crosswalk
 
+### Limitations of College Scorecard:
+- **Title IV Students**: The dataset only includes students who are considered Title IV students
+  - [See Definition for Title IV Students](https://www.congress.gov/crs-product/R43159)
 
 ## Rough Schema
 - **Rows:** one row per institution x 4-digit CIP program x credential level
