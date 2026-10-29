@@ -56,7 +56,21 @@ Data sources used:
     - Within the final dataset, records are organized by `unitid + cipcode + credlev`
     - CIP codes are kept as text to preserve leading 0s
 
-## Parquet file view (sample of 25):
+## Unique Years of Median Salary Data for New Graduates
+
+| CSV Scraped From | Graduating class(es) represented within the CSV |
+|---|---|
+| 2016 | Class of 2014-2015 -- 1 year after graduating |
+| 2017 | Class of 2015-2016 -- 1 year after graduating<br>Class of 2014-2015 -- 2 years after graduating |
+| 2018 | Class of 2016-2017 -- 1 year after graduating<br>Class of 2015-2016 -- 2 years after graduating<br>Class of 2014-2015 -- 3 years after graduating |
+| 2019 | Class of 2017-2018 -- 1 year after graduating<br>Class of 2015-2016 -- 3 years after graduating<br>Class of 2014-2015 -- 4 years after graduating |
+| 2020 | Class of 2018-2019 -- 1 year after graduating<br>Class of 2015-2016 -- 4 years after graduating<br>Class of 2014-2015 -- 5 years after graduating |
+| 2021 | Class of 2019-2020 -- 1 year after graduating<br>Class of 2015-2016 -- 5 years after graduating |
+| 2022 | Class of 2020-2021 -- 1 year after graduating<br>Class of 2017-2018 -- 4 years after graduating<br>Class of 2016-2017 -- 5 years after graduating<br>Class of 2014-2015 -- 7 years after graduating |
+| 2023 | Class of 2021-2022 -- 1 year after graduating<br>Class of 2018-2019 -- 4 years after graduating<br>Class of 2017-2018 -- 5 years after graduating<br>Class of 2015-2016 -- 7 years after graduating |
+
+
+## UPDATE THIS WHEN YOU GET A CHANCE Parquet file view (sample of 25):
 
 <img width="1293" height="468" alt="Screenshot 2026-09-21 at 11 29 30 AM" src="https://github.com/user-attachments/assets/c0f8d31c-6853-4e1c-987e-444655ab7467" />
 
