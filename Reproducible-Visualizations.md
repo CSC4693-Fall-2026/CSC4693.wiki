@@ -17,9 +17,11 @@ https://public.tableau.com/app/profile/kaitlyn.carrillo/viz/DepartmentYearBasePa
 https://public.tableau.com/app/profile/kaitlyn.carrillo/viz/CampusDepartmentYearBasePay/Dashboard3?publish=yes
 
 **1 Year vs 5 Year Earnings by Department**
+
 https://public.tableau.com/views/1_year_vs_5_year/Sheet1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link 
 
 **1 Year vs 5 Year Earnings by Program**
+
 https://public.tableau.com/app/profile/nicholas.carboni/viz/Book2Mostprogramspaymorefiveyearsoutthantheydidafteroneyear_/Sheet1?publish=yes
 
 ### Takeaways
