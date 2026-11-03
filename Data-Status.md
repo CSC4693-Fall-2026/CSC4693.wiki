@@ -71,35 +71,6 @@ These are the current department buckets we are using. These are and should be s
 
 To see what filters are used review the following python notebook: [Filter & Sort Notebook](https://github.com/CSC4693-Fall-2026/CSC4693/blob/main/Faculty/filter_and_sort.ipynb)
 
-
-## Department Buckets
-
-These are the current department buckets we are using. These are and should be subject to change/auditing in the future.
-
-
-* Engineering 
-    * Currently accounts for **(191 uc + 65 csu departments)**
-* Computer Science
-    * Currently accounts for **(80 uc + 61 csu departments)**
-* Science & Mathematics
-    * Currently accounts for **(478 uc + 78 csu departments)**
-* Medicine & Heath Sciences
-    * Currently accounts for **(2,329 uc + 55 csu departments)**
-* Business, Economics & Finance
-    * Currently accounts for **(177 uc + 104 csu departments)**
-* Agriculture, Food & Animal
-    * Currently accounts for **(63 uc + 35 csu departments)**
-* Architecture & Environmental Design
-    * Currently accounts for **(118 uc + 39 csu departments)**
-* Humanities & Languages
-    * Currently accounts for **(457 uc + 230 csu departments)**
-* Social Sciences & Communication
-    * Currently accounts for **(340 uc + 163 csu departments)**
-* Education & Public Administration
-    * Currently accounts for **(114 uc + 102 csu departments)**
-
-To see what filters are used review the following python notebook: [Filter & Sort Notebook](https://github.com/CSC4693-Fall-2026/CSC4693/blob/main/Faculty/filter_and_sort.ipynb)
-
 ## Issues, Methodology, & Data Collection Notes
 
 
