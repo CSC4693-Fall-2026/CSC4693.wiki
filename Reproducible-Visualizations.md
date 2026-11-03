@@ -1,7 +1,16 @@
-## Nick
+## Visualizations
 <img width="1043" height="583" alt="Screenshot 2026-11-03 at 2 31 25 AM" src="https://github.com/user-attachments/assets/4e91521d-020d-45ea-8729-7ba37ea7094c" />
 <img width="1069" height="600" alt="Screenshot 2026-11-03 at 2 31 17 AM" src="https://github.com/user-attachments/assets/6d77e14c-c500-4347-b64f-dc5b1afe4f84" />
 .twbx files pushed to github, pr open -- should be fully packaged workbook files
+
+**Campus/Department Base Pay**
+https://public.tableau.com/app/profile/kaitlyn.carrillo/viz/CampusDepartmentYearBasePay/Dashboard1?publish=yes
+
+**Department/Year Base Pay**
+https://public.tableau.com/app/profile/kaitlyn.carrillo/viz/DepartmentYearBasePay/Dashboard2?publish=yes
+
+**Campus/Department/Year Base Pay**
+https://public.tableau.com/app/profile/kaitlyn.carrillo/viz/CampusDepartmentYearBasePay/Dashboard3?publish=yes
 
 ### Takeaways
 - learning curve steeper than expected
