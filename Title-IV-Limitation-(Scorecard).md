@@ -15,7 +15,7 @@ Title IV  coverage by campus
 <img width="945" height="1103" alt="title_iv_coverage_by_campus" src="https://github.com/user-attachments/assets/113197bc-7369-445e-8a98-dfcafb8a66d2" />
 
 <img width="867" height="765" alt="image" src="https://github.com/user-attachments/assets/3cd5b1bd-5fb6-43d2-9fb1-6afb3a9874dd" />
-
+(Figure 3 from Comparing Earnings Outcome Differences Between All Graduates and Title IV Graduates by Andrew Foote)
 
 ## How much it skews earnings
 
