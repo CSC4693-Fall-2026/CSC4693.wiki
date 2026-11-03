@@ -4,7 +4,7 @@ The purpose of this page is to keep an active record of the current state of the
 
 Please update the date whenever you add to this page.
 
-# Faculty (11/2/26)
+# Faculty (11/3/26)
 
 ## Shape and Schema of the Faculty Data
 
@@ -33,7 +33,8 @@ The dataset we are building for the faculty salary contains the following column
 | year | INT | The reporting year of the record. |
 | campus | STR | The specific university campus or school name. |
 | name | STR | Full name of the employee or faculty member. |
-| title | STR | Official listed job or staff title. |
+| title_tc | STR | Job title from Transparent California. |
+| title_scrapped | STR | Job title from our data scrapping. |
 | role | STR | Standardized role bucket. |
 | original_department | STR | Raw department data as originally reported. |
 | department | STR | Standardized department bucket. |
