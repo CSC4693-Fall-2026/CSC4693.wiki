@@ -8,7 +8,7 @@
   - relations and unions are hard
   - data still not perfect, e.g. institution != campus name, requiring to create calculated fields
 - need to determine how to connect to our parquets
-  - tableau doesn't have a connector by default
+  - tableau doesn't have a parquet connector by default
   - there are workarounds, via S3 or DuckDB, worth exploring?
 
 ### Future Work 
