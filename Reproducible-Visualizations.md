@@ -4,13 +4,15 @@
 .twbx files pushed to github, pr open -- should be fully packaged workbook files
 
 **Campus/Department Base Pay**
-https://public.tableau.com/app/profile/kaitlyn.carrillo/viz/CampusDepartmentYearBasePay/Dashboard1?publish=yes
+
+https://public.tableau.com/app/profile/kaitlyn.carrillo/viz/CampusDepartmentBasePay/Dashboard1?publish=yes
 
 **Department/Year Base Pay** 
 
 https://public.tableau.com/app/profile/kaitlyn.carrillo/viz/DepartmentYearBasePay/Dashboard2?publish=yes
 
 **Campus/Department/Year Base Pay**
+
 https://public.tableau.com/app/profile/kaitlyn.carrillo/viz/CampusDepartmentYearBasePay/Dashboard3?publish=yes
 
 ### Takeaways
