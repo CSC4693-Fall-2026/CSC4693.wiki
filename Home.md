@@ -44,32 +44,10 @@ To see the full structure: [[Full Data Dictionary & Drive Documentation|Data-Dic
 
 ```text
 CSC4693 (Google Drive Root)
-├── USE THIS DATA/                                      <-- START HERE (Golden Datasets)
-│   ├── Cleaned_uc_salaries_with_buckets_2013-2024.parquet      (UC Faculty + Buckets)
-│   ├── csu_depbucket_cleaned_joined_pay_2013-2024.parquet      (CSU Faculty + Buckets)
-│   └── Student-earnings-with-buckets.parquet                   (Grad Earnings + Buckets)
-│
+├── data.zip        <--- Download this and run the pipeline 
+├── Processed Data/
 ├── Faculty Data/
-│   ├── CSU Data/
-│   │   ├── Separate CSU Data/
-│   │   ├── csu_bucket_pay_stats_by_year_campus_2013-2024.parquet
-│   │   ├── csu_cleaned_joined_pay_2013-2024.parquet
-│   │   ├── transparent_california_filtered_csu_salaries_2013-2024.parquet
-│   │   └── transparent_california_no_dup_filtered_csu_salaries_2013-2024.parquet
-│   │
-│   ├── UC Data/
-│   │   ├── Uc-faculty_2013-2024.parquet
-│   │   ├── Uc_bucket_pay_stats_by_year_campus.parquet
-│   │   └── Uc_faculty_timeseries.parquet
-│   │
-│   └── Old Data/
-│
 ├── Student Data/
-│   ├── student_pay_stats.parquet
-│   ├── student_earnings_timeseries.parquet
-│   ├── Student-earnings.parquet
-│   └── earning_buckets.csv
-│
 └── Raw data files/
     └── all_csu_scraped_data_combined.parquet
 ```
@@ -89,12 +67,12 @@ CSC4693/
 │   ├── USE_THIS_CSU_Pipeline.ipynb
 │   └── USE_THIS_Student_pipeline.ipynb
 │
-├── Faculty/                 ← Faculty modeling and validation
-├── Models/                  ← Data preparation and model audits
+├── Faculty/
+├── Models/
 ├── viz/
-│   ├── scripts/             ← Visualization code
-│   └── output/              ← Generated figures and visuals
+│   ├── scripts/
+│   └── output/
 │
-└── past-work/               ← Archived earlier work; not the active pipeline
+└── past-work/
 ```
 
