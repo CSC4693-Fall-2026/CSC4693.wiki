@@ -7,7 +7,7 @@
 
 ## How much of each campus is actually covered
 
-- Somewhere between 30% (UC Berkeley) and 67% (CSU LA) of bachelor’s grads end up in the earnings data
+- Between 30% (UC Berkeley) and 76% (Cal Poly Humboldt) of bachelor’s grads end up in the earnings data, not counting tiny Cal Poly Maritime
 - UC is a bit more affected than CSU: about 45% coverage at the median UC campus vs 52% for CSU
 - Most campuses fall below the ~60% coverage the Census comparison study worked with
 
