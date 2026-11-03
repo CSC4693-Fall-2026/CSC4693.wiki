@@ -4,20 +4,20 @@ The purpose of this page is to keep an active record of the current state of the
 
 Please update the date whenever you add to this page.
 
-# Faculty (10/26/26)
+# Faculty (11/2/26)
 
 ## Shape and Schema of the Faculty Data
 
 The dataset we are building for the faculty salary contains the following columns.
 
 **UC**
+
 | Column    | Type | Description |
 | -------- | ------- | ------- |
 | year  | INT    |  The reporting year of the record (currently ranging from 2013 to 2024).   |
 | campus | STR     | The specific university campus (e.g., "santa cruz", "berkeley", etc.).    |
-| first_name    | STR    | Faculty member's first name.   |
-| last_name  |  STR  | Faculty member's last name.   |
-| title_name  |  STR  |  Faculties listed staff title.  |
+| name    | STR    | Faculty member's full name.   |
+| title  |  STR  |  Faculties listed staff title.  |
 | role | STR | Standardized role bucket. |
 | original_department |  STR  | Raw faculty department data. |
 | department |  STR  | Standardized faculty department bucket. (see below) |
@@ -30,19 +30,47 @@ The dataset we are building for the faculty salary contains the following column
 
 | Column | Type | Description |
 | -- | -- | -- |
-| year_transparentCA | INT | The reporting year of the record. |
-| school | STR | The specific university campus or school name. |
+| year | INT | The reporting year of the record. |
+| campus | STR | The specific university campus or school name. |
 | name | STR | Full name of the employee or faculty member. |
 | title | STR | Official listed job or staff title. |
 | role | STR | Standardized role bucket. |
 | original_department | STR | Raw department data as originally reported. |
 | department | STR | Standardized department bucket. |
 | base_pay | INT | Base salary compensation. |
-| total_pay | INT | Total compensation received (gross pay). |
+| gross_pay | INT | Total compensation received (gross pay). |
 | overtime_pay | INT | Overtime compensation. |
 | other_pay | INT | Additional pay, stipends, bonuses, or other compensation. |
 
 Raw data and parquets can be found at the following [Google Drive](https://drive.google.com/drive/folders/1JIC3yfQ-2-siGTgWW8LAvi-2jwqDDESW?usp=drive_link) (To be updated)
+
+## Department Buckets
+
+These are the current department buckets we are using. These are and should be subject to change/auditing in the future.
+
+* Engineering
+    * Currently accounts for **(191 uc + 65 csu departments)**
+* Computer Science
+    * Currently accounts for **(80 uc + 61 csu departments)**
+* Science & Mathematics
+    * Currently accounts for **(478 uc + 78 csu departments)**
+* Medicine & Heath Sciences
+    * Currently accounts for **(2,329 uc + 55 csu departments)**
+* Business, Economics & Finance
+    * Currently accounts for **(177 uc + 104 csu departments)**
+* Agriculture, Food & Animal
+    * Currently accounts for **(63 uc + 35 csu departments)**
+* Architecture & Environmental Design
+    * Currently accounts for **(118 uc + 39 csu departments)**
+* Humanities & Languages
+    * Currently accounts for **(457 uc + 230 csu departments)**
+* Social Sciences & Communication
+    * Currently accounts for **(340 uc + 163 csu departments)**
+* Education & Public Administration
+    * Currently accounts for **(114 uc + 102 csu departments)**
+
+To see what filters are used review the following python notebook: [Filter & Sort Notebook](https://github.com/CSC4693-Fall-2026/CSC4693/blob/main/Faculty/filter_and_sort.ipynb)
+
 
 ## Department Buckets
 
