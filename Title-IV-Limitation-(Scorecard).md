@@ -14,6 +14,9 @@
 Title IV  coverage by campus
 <img width="945" height="1103" alt="title_iv_coverage_by_campus" src="https://github.com/user-attachments/assets/113197bc-7369-445e-8a98-dfcafb8a66d2" />
 
+<img width="867" height="765" alt="image" src="https://github.com/user-attachments/assets/3cd5b1bd-5fb6-43d2-9fb1-6afb3a9874dd" />
+
+
 ## How much it skews earnings
 
 - A Census study comparing all grads to aided grads found 1-year medians were basically the same, with aided grads about 4% lower by year 10, and the gap was bigger at schools with less coverage
