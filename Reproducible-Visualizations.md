@@ -4,7 +4,7 @@
 .twbx files pushed to github, pr open -- should be fully packaged workbook files
 
 ### Takeaways
-- learning curve steeprer than expected
+- learning curve steeper than expected
   - relations and unions are hard
   - data still not perfect, e.g. institution != campus name, requiring to create calculated fields
 - need to determine how to connect to our parquets
@@ -12,6 +12,7 @@
   - there are workarounds, via S3 or DuckDB, worth exploring?
 
 ### Future Work 
+1. Scrollytelling visuals 
 | Visual             | The story                                                                                                                                                                                                                   | From the golden data                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Scrollable map      | Graduate pay differs across California schools. Some schools sit far above a faculty benchmark and some sit far below. The view then moves to Cal Poly and asks whether that gap is the same in every field.                | The school comparison can be told for all 33 UC and CSU campuses. Each campus has program earnings, and each campus now has its own faculty pay, so a school can be compared with its own professors instead of with one Cal Poly number. The Cal Poly field comparison can be told with department buckets. Computer Science is one of the few fields where graduates earn more than the faculty median. Putting those schools on a map still needs coordinates, but the comparison itself does not. |
@@ -20,3 +21,4 @@
 | Dot pay by major    | Inside one Cal Poly field, professor pay is a cloud of people, and graduate pay is a cloud of people. The question is how much those two clouds overlap.                                                                    | The faculty half can be told. The faculty files list each person, so a field can show a real spread of gross pay. The graduate half cannot. The student file gives a typical amount for a program and a count of graduates, not a pay amount for each graduate. A single graduate dot can be placed inside the faculty cloud. A second cloud for graduates cannot be drawn.                                                                                                                           |
 | Role mix            | A department is not only professors. The bar shows which job types make up the people, and which job types make up the pay, and those two answers can differ.                                                               | This story can be told for CSU and for UC, for every year from 2013 to 2024. Both faculty files have the year, the campus, the role, the department bucket, and gross pay. Counting people and summing pay are both possible. Some job titles will need to be grouped so the bars stay readable. The student file is not part of this story.                                                                                                                                                          |
 
+2. Storing our golden data, connecting to tableau
