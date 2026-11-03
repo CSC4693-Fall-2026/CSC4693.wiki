@@ -76,49 +76,25 @@ CSC4693 (Google Drive Root)
 
 ---
 
-### Repository Structure
+## Repository Structure
 
-* update as needed
 ```text
-repository/
-│
+CSC4693/
 ├── data/
-│   └── scrapes/
-│       └── Raw downloaded and scraped source data
+│   ├── raw/                 ← Downloaded source data
+│   └── processed/           ← Generated pipeline outputs
 │
-├── processing/
-│   ├── join/
-│   │   └── Scripts for joining datasets together
-│   │
-│   ├── student/
-│   │   └── Data processing for student-related datasets
-│   │
-│   └── faculty/
-│       ├── csu/
-│       │   └── CSU-specific processing files
-│       │
-│       └── uc/
-│           └── UC-specific processing files
+├── data-pipline/
+│   ├── USE_THIS_UC_Pipeline.ipynb
+│   ├── USE_THIS_CSU_Pipeline.ipynb
+│   └── USE_THIS_Student_pipeline.ipynb
 │
-├── exploration/
-│   ├── output/
-│   │   └── Results from exploratory analysis
-│   │
-│   ├── student/
-│   │   └── Exploratory analysis of student data
-│   │
-│   └── faculty/
-│       └── Exploratory analysis of faculty data
-│
+├── Faculty/                 ← Faculty modeling and validation
+├── Models/                  ← Data preparation and model audits
 ├── viz/
-│   ├── output/
-│   │   └── Generated charts, figures, and visual outputs
-│   │
-│   └── scripts/
-│       └── Code used to create visualizations
+│   ├── scripts/             ← Visualization code
+│   └── output/              ← Generated figures and visuals
 │
-└── tests/
-    └── Tests for data-processing and analysis scripts
+└── past-work/               ← Archived earlier work; not the active pipeline
 ```
-
 
