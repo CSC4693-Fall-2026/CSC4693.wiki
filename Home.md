@@ -15,20 +15,24 @@ Welcome to the central hub for the CSC 4693 capstone project. Our goal is to ana
 
 ---
 
-### How to Get the Data
+## Get the Data and Run the Pipeline
 
-All raw datasets, intermediate outputs, and cleaned parquet files live on the Google Drive:
-* **[CSC 4693 Google Drive Folder](https://drive.google.com/drive/folders/1JIC3yfQ-2-siGTgWW8LAvi-2jwqDDESW?usp=drive_link)** *(Request access if needed)*
+This is the data workflow:
 
-### Golden Datasets (`USE THIS DATA`)
-If you are building visualizations, running statistical tests, or drafting the report, **use the files in the `USE THIS DATA` folder first**:
+1. Download the data.zip folder from [CSC 4693 Google Drive Folder](https://drive.google.com/drive/folders/1JIC3yfQ-2-siGTgWW8LAvi-2jwqDDESW?usp=drive_link)** *(Request access if needed)*
+2. Extract the bundles into the repository root so their contents populate data/raw/.
+3. Install the project dependencies from `requirements.txt`
+4. Open each USE_THIS_*.ipynb notebook and choose Run All
 
-| System / Scope | Rows | Source Pipeline | Key Columns |
-| :--- | :---: | :--- | :--- |
-| UC Faculty (2013–2024) | 3,660,661 | `UC_Pipeline.ipynb` | `Year`, `Campus`, `First_name`, `Last_name`, `Title_name`, `Original_Department`, `Department` (bucket), `Base_pay`, `Gross_pay`, `Overtime_pay`, `Other_pay` |
-| CSU Faculty (2013–2024) | 148,284 | `CSU_Pipeline.ipynb` | `year_transparentCA`, `school`, `name`, `title`, `original_department`, `department` (bucket), `total_pay`, `base_pay`, `overtime_pay`, `other_pay` |
-| CSU & UC Grads (2024 Scorecard) | 4,407 | `Student_pipeline.ipynb` | `Institution`, `Program`, `department` (bucket), `earn_mdn_1yr`, `earn_mdn_4yr`, `earn_mdn_5yr`, `earn_count_1yr`, `earn_count_4yr`, `earn_count_5yr` |
+Run these three notebooks:
 
+* `USE_THIS_UC_Pipeline.ipynb`
+
+* `USE_THIS_CSU_Pipeline.ipynb`
+
+* `USE_THIS_Student_pipeline.ipynb`
+
+The notebooks create the processed datasets in data/processed/. Do not use old Drive copies of cleaned or intermediate datasets for analysis; regenerate the processed files from raw data when possible.
 ---
 
 ### Condensed Google Drive Map
