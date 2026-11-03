@@ -20,7 +20,7 @@ Title IV  coverage by campus
 ## How much it skews earnings
 
 - A Census study comparing all grads to aided grads found 1-year medians were basically the same, with aided grads about 4% lower by year 10, and the gap was bigger at schools with less coverage
-- Our own data shows the same pattern: in the same program, non-Pell aided grads make about 5% more than Pell grads 1 year out and about 10% more by year 4
+- Within Scorecard’s own data, non-Pell aided grads (generally higher-income) earn about 5% more than Pell grads in the same program 1 year out, and about 10% more by year 4. Like the Census study, the gap grows over time.
 - Scorecard likely understates earnings by close to 0% at 1 year and a few percent later in careers (up to ~4–5% by year 10 at our lowest-coverage campuses), based on Foote 2021
 - Since the bias pushes earnings down, any “grads out-earn their professors” finding is if anything conservative
 
