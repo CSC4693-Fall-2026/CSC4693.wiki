@@ -35,7 +35,7 @@ aws s3api head-object \
   --key golden_csu_2013-2024.parquet
 ```
 
-#### Python
+#### Python:
 
 The following code exists as a notebook at `data-pipline/upload_parquets_to_s3.ipynb`. You will need to set your env variables, see slack for credentials!
 
