@@ -1,25 +1,27 @@
-## **Current Documentation (Updated to Wk3 - Sean, Yahir, Jillian)**
+# Student Data Documentation
 
-### **Selected Source:** College Scorecard
-Data Documentation:
+## **Selected Source:** College Scorecard
+### Data Documentation:
 - [Documentation for the specific source within College Scorecard we used](https://collegescorecard.ed.gov/data/data-documentation/)
 
-Features:
+### Features:
 - Provides earnings by institution, field of study, and credential level
 - Includes tuition, debt, completion rates, and other college characteristics
 - Best suited for standardized comparisons across many schools and majors
 - Very accessible (Public downloadable datasets, API, good documentation / data dictionaries)
 
-Scope:
+### Scope:
 - California public universities (CSU / UC)
 - Graduating Class of 2017-2018
   - We are using their one and five year median salary data
 
-Data sources used from [College Scorecard All Data Files ZIP](https://collegescorecard.ed.gov/data/):
+### Data sources used from [College Scorecard All Data Files ZIP](https://collegescorecard.ed.gov/data/):
 - `FieldOfStudyData1718_1819_PP.csv`
   - Used for the 1 year median salary data for the class of 2017-2018
 - `FieldOfStudyData2122_2223_PP.csv`
   - Used for the 5 year median salary data for the class of 2017-2018
+
+**Note:** The last time that we downloaded this data was on November 10, 2026. At the time, College Scorecard reported that the data had last been updated on November 2, 2026
 
 
 ### Limitations of College Scorecard:
@@ -76,7 +78,7 @@ Data sources used from [College Scorecard All Data Files ZIP](https://collegesco
 
 ## UPDATE THIS WHEN YOU GET A CHANCE Parquet file view (sample of 25):
 
-<img width="1293" height="468" alt="Screenshot 2026-09-21 at 11 29 30 AM" src="https://github.com/user-attachments/assets/c0f8d31c-6853-4e1c-987e-444655ab7467" />
+<img width="1293" height="468" alt="Screenshot 2026-09-21 at 11 29 30 AM" src="https://github.com/user-attachments/assets/c0f8d31c-6853-4e1c-987e-444655ab7467" />
 
 
 ### Source History
@@ -96,9 +98,7 @@ Data sources used from [College Scorecard All Data Files ZIP](https://collegesco
   - Covers California universities
   - Publicly downloadable and easier to process into a dataset
 
-Reasons for not choosing a different source:
+#### Reasons for not choosing a different source:
 - **PSEO:** Does not include California
 - **CSU / UC Earnings:** Has 10-year horizons, but only summary statistics (no individual data rows)
 - **GSR (Cal Poly):** Limited scope + cannot access
-
-
