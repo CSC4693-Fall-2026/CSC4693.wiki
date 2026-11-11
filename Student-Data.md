@@ -12,11 +12,15 @@ Features:
 
 Scope:
 - California public universities (CSU / UC)
+- Graduating Class of 2017-2018
+  - We are using their one and five year median salary data
 
-Data sources used:
-- `Most-Recent-Cohorts-Field-of-Study.csv`
-- `Most-Recent-Cohorts-Institution.csv`
-- `CW2024_prelim.xlsx` CSU / UC crosswalk
+Data sources used from [College Scorecard All Data Files ZIP](https://collegescorecard.ed.gov/data/):
+- `FieldOfStudyData1718_1819_PP.csv`
+  - Used for the 1 year median salary data for the class of 2017-2018
+- `FieldOfStudyData2122_2223_PP.csv`
+  - Used for the 5 year median salary data for the class of 2017-2018
+
 
 ### Limitations of College Scorecard:
 - **Title IV Students**: The dataset only includes students who are considered Title IV students
@@ -92,7 +96,7 @@ Data sources used:
   - Covers California universities
   - Publicly downloadable and easier to process into a dataset
 
-Why not others:
+Reasons for not choosing a different source:
 - **PSEO:** Does not include California
 - **CSU / UC Earnings:** Has 10-year horizons, but only summary statistics (no individual data rows)
 - **GSR (Cal Poly):** Limited scope + cannot access
