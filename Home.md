@@ -22,15 +22,15 @@ This is the data workflow:
 1. Download the data.zip folder from [CSC 4693 Google Drive Folder](https://drive.google.com/drive/folders/1JIC3yfQ-2-siGTgWW8LAvi-2jwqDDESW?usp=drive_link)** *(Request access if needed)*
 2. Extract the bundles into the repository root so their contents populate data/raw/.
 3. Install the project dependencies from `requirements.txt`
-4. Open each USE_THIS_*.ipynb notebook and choose Run All
+4. Open each *_Pipeline.ipynb notebook and choose Run All
 
 Run these three notebooks:
 
-* `USE_THIS_UC_Pipeline.ipynb`
+* `UC_Pipeline.ipynb`
 
-* `USE_THIS_CSU_Pipeline.ipynb`
+* `CSU_Pipeline.ipynb`
 
-* `USE_THIS_Student_pipeline.ipynb`
+* `Student_pipeline.ipynb`
 
 
 The notebooks create the processed datasets in data/processed/. Do not use old Drive copies of cleaned or intermediate datasets for analysis; regenerate the processed files from raw data when possible.
@@ -49,7 +49,6 @@ CSC4693 (Google Drive Root)
 ├── Faculty Data/
 ├── Student Data/
 └── Raw data files/
-    └── all_csu_scraped_data_combined.parquet
 ```
 
 ---
@@ -63,16 +62,11 @@ CSC4693/
 │   └── processed/           ← Generated pipeline outputs
 │
 ├── data-pipline/
-│   ├── USE_THIS_UC_Pipeline.ipynb
-│   ├── USE_THIS_CSU_Pipeline.ipynb
-│   └── USE_THIS_Student_pipeline.ipynb
+│   ├── UC_Pipeline.ipynb
+│   ├── CSU_Pipeline.ipynb
+│   └── Student_pipeline.ipynb
 │
-├── Faculty/
 ├── Models/
 ├── viz/
-│   ├── scripts/
-│   └── output/
-│
-└── past-work/
 ```
 
