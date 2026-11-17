@@ -30,3 +30,4 @@ The notebook converts the one-year value from 2020 to 2024 dollars. It uses a CP
 
 The earnings data are linked to federal student aid records. They exclude people who were enrolled or didn't work during the measurement year, so they don't represent every graduate. The high suppression also means the summaries cover only the programs with reported values.
 
+### AI WAS USED TO ORGANIZE MY WALL-OF-TEXT BRAINDUMP INTO A READABLE REPORT
