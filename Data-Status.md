@@ -43,35 +43,7 @@ The dataset we have built for the faculty salary contains the following columns:
 | other_pay | INT | Additional pay, stipends, bonuses, or other compensation. |
 | uid | INT | Unique identifier for each faculty |
 
-Raw data and parquets can be found at the following [Google Drive](https://drive.google.com/drive/folders/1JIC3yfQ-2-siGTgWW8LAvi-2jwqDDESW?usp=drive_link) (To be updated)
-
-## Department Buckets
-
-These are the department buckets we are using.
-
-* Science & Mathematics
-    * Currently accounts for **(206 uc + 79 csu departments)**
-* Social Sciences & Communication
-    * Currently accounts for **(145 uc + 181 csu departments)**
-* Engineering
-    * Currently accounts for **(105 uc + 60 csu departments)**
-* Education
-    * Currently accounts for **(37 uc + 82 csu departments)**
-* Business, Economics & Finance
-    * Currently accounts for **(32 uc + 69 csu departments)**
-* Computer Science
-    * Currently accounts for **(29 uc + 46 csu departments)**
-* Architecture & Environmental Design
-    * Currently accounts for **(26 uc + 29 csu departments)**
-* Humanities & Languages
-    * Currently accounts for **(210 uc + 190 csu departments)**
-* Agriculture, Food & Animal
-    * Currently accounts for **(21 uc + 23 csu departments)**
-* Public Administration & Law
-    * Currently accounts for **(21 uc + 14 csu departments)**
-
-To see what filters are used review the data pipeline.
-
+Raw data can be found at the following [Google Drive](https://drive.google.com/drive/folders/1JIC3yfQ-2-siGTgWW8LAvi-2jwqDDESW?usp=drive_link)
 
 ## Data Cleaning and Filtering Overview
 
@@ -106,20 +78,59 @@ The pipelines both use filters on title and department to identify instructional
 
 5. **Classify titles, clean, and export.** Determine `tenure_track` or `lecturer`, prioritizing the Transparent California title and using the scraped title as a fallback. Standardize campus labels, add `system = CSU`, replace names with generated identifiers, and save the cleaned parquet.
 
-**Note of Tenure and Hire Year Tracking**
+## Methodology Notes & Issues
 
-* Because explicit original hire dates were unavailable in the current raw data, faculty tenures are measured starting from **2014**
-    * This ensures that "Year 1" salaries reflect and actual initial year of employment observed in the time frame rather than the first observation of an existing employee.
-    * The consequence of doing this is we lose a lot of data points on everyone who was hired before 2014. 
-    * A further issue with doing this is it disregards cohort sizes.
+- **Title categories are proxies.** `tenure_track` is a project-defined grouping based on title patterns, not verified tenure status. It includes some appointments that may be adjunct, visiting, or otherwise outside a strict tenure-track definition.
 
-**Issues with current buckets and bucketing logic**
+- **CSU matching uses names only.** The current join checks normalized first and last names, without checking campus or reporting year. Shared names can produce incorrect or multiple matches.
+
+- **CSU information is not historically aligned.** CSU directory departments and titles are attached to historical payroll records without matching the directory snapshot to each reporting year. They may not reflect an employee’s earlier appointment.
+
+- **Medical staff have been excluded** Our projects scope does not account for medical teaching staff.
+
+- **Pay is not adjusted for employment intensity.** Part-time, partial-year, and zero-base-pay records are included. The pipelines do not annualize salaries, adjust for full-time equivalency, or adjust for inflation.
 
 
 
-**The following is AI Generated Based off of the current student Pipeline**
+## Department Buckets
+
+These are the department buckets we are using.
+
+* Science & Mathematics
+    * Currently accounts for **(206 uc + 79 csu departments)**
+* Social Sciences & Communication
+    * Currently accounts for **(145 uc + 181 csu departments)**
+* Engineering
+    * Currently accounts for **(105 uc + 60 csu departments)**
+* Education
+    * Currently accounts for **(37 uc + 82 csu departments)**
+* Business, Economics & Finance
+    * Currently accounts for **(32 uc + 69 csu departments)**
+* Computer Science
+    * Currently accounts for **(29 uc + 46 csu departments)**
+* Architecture & Environmental Design
+    * Currently accounts for **(26 uc + 29 csu departments)**
+* Humanities & Languages
+    * Currently accounts for **(210 uc + 190 csu departments)**
+* Agriculture, Food & Animal
+    * Currently accounts for **(21 uc + 23 csu departments)**
+* Public Administration & Law
+    * Currently accounts for **(21 uc + 14 csu departments)**
+
+To see what filters are used review the data pipeline.
+
+## Golden data counts
+
+| Dataset | Final records | Reporting years |
+| --- | ---: | --- |
+| UC | 191,726 | 2013–2024 |
+| CSU | 98,653 | 2013–2024 |
+| **Total** | **290,379** | **2013–2024** |
+
 
 # Student (11/02/26)
+
+**The following is AI Generated Based off of the current student Pipeline**
 
 ## Shape and Schema of the Student Data
 
