@@ -47,7 +47,7 @@ Raw data and parquets can be found at the following [Google Drive](https://drive
 
 ## Department Buckets
 
-These are the current department buckets we are using. These are and should be subject to change/auditing in the future.
+These are the department buckets we are using.
 
 * Science & Mathematics
     * Currently accounts for **(206 uc + 79 csu departments)**
