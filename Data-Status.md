@@ -4,11 +4,11 @@ The purpose of this page is to keep an active record of the current state of the
 
 Please update the date whenever you add to this page.
 
-# Faculty (11/3/26)
+# Faculty (11/16/26)
 
 ## Shape and Schema of the Faculty Data
 
-The dataset we are building for the faculty salary contains the following columns.
+The dataset we have built for the faculty salary contains the following columns:
 
 **UC**
 
@@ -16,15 +16,16 @@ The dataset we are building for the faculty salary contains the following column
 | -------- | ------- | ------- |
 | year  | INT    |  The reporting year of the record (currently ranging from 2013 to 2024).   |
 | campus | STR     | The specific university campus (e.g., "santa cruz", "berkeley", etc.).    |
-| name    | STR    | Faculty member's full name.   |
-| title  |  STR  |  Faculties listed staff title.  |
-| role | STR | Standardized role bucket. |
+| system | STR | The specific university system {UC} |
+| original_title |  STR  | Faculties listed staff title *Unique to UC* |
+| title  |  STR  |  Faculties title split into {tenure_track, lecturer}  |
 | original_department |  STR  | Raw faculty department data. |
 | department |  STR  | Standardized faculty department bucket. (see below) |
 | base_pay | INT | Base faculty salary. |
 | gross_pay | INT | Total faculty compensation. |
 | overtime_pay | INT | Overtime compensation. |
 | other_pay | INT | Additional stipends, bonuses, or other compensation. |
+| uid    | INT | Unique identifier for each faculty   |
 
 **CSU**
 
@@ -32,16 +33,15 @@ The dataset we are building for the faculty salary contains the following column
 | -- | -- | -- |
 | year | INT | The reporting year of the record. |
 | campus | STR | The specific university campus or school name. |
-| name | STR | Full name of the employee or faculty member. |
-| title_tc | STR | Job title from Transparent California. |
-| title_scrapped | STR | Job title from our data scrapping. |
-| role | STR | Standardized role bucket. |
+| system | STR | The specific university system {CSU} |
+| title | STR | Title adapted from Transparent CA & scrapped data {tenure_track, lecturer} |
 | original_department | STR | Raw department data as originally reported. |
 | department | STR | Standardized department bucket. |
 | base_pay | INT | Base salary compensation. |
 | gross_pay | INT | Total compensation received (gross pay). |
 | overtime_pay | INT | Overtime compensation. |
 | other_pay | INT | Additional pay, stipends, bonuses, or other compensation. |
+| uid | INT | Unique identifier for each faculty |
 
 Raw data and parquets can be found at the following [Google Drive](https://drive.google.com/drive/folders/1JIC3yfQ-2-siGTgWW8LAvi-2jwqDDESW?usp=drive_link) (To be updated)
 
