@@ -70,7 +70,7 @@ These are the department buckets we are using.
 * Public Administration & Law
     * Currently accounts for **(21 uc + 14 csu departments)**
 
-To see what filters are used review the following python notebook: [Filter & Sort Notebook](https://github.com/CSC4693-Fall-2026/CSC4693/blob/main/Faculty/filter_and_sort.ipynb)
+To see what filters are used review the data pipeline.
 
 ## Issues, Methodology, & Data Collection Notes
 
