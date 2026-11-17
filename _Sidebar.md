@@ -6,7 +6,7 @@
 
 ### Data & Documentation
 * [[Data Status|Data-Status]]
-* [[Faculty Data|Faculty-Data]]
+* [[CSU Data|Faculty-Data]]
 * [[Student Data|Student-Data]]
 * [[Data Dictionary & Drive|Data-Dictionary]]
 * [[Data Validation & QA|Data-Validation]]
