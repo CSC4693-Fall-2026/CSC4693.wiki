@@ -50,25 +50,25 @@ Raw data and parquets can be found at the following [Google Drive](https://drive
 These are the current department buckets we are using. These are and should be subject to change/auditing in the future.
 
 * Science & Mathematics
-    * Currently accounts for **(206 uc + 65 csu departments)**
+    * Currently accounts for **(206 uc + 79 csu departments)**
 * Social Sciences & Communication
-    * Currently accounts for **(145 uc + 61 csu departments)**
+    * Currently accounts for **(145 uc + 181 csu departments)**
 * Engineering
-    * Currently accounts for **(105 uc + 78 csu departments)**
+    * Currently accounts for **(105 uc + 60 csu departments)**
 * Education
-    * Currently accounts for **(37 uc + 78 csu departments)**
+    * Currently accounts for **(37 uc + 82 csu departments)**
 * Business, Economics & Finance
-    * Currently accounts for **(32 uc + 55 csu departments)**
+    * Currently accounts for **(32 uc + 69 csu departments)**
 * Computer Science
-    * Currently accounts for **(29 uc + 104 csu departments)**
+    * Currently accounts for **(29 uc + 46 csu departments)**
 * Architecture & Environmental Design
-    * Currently accounts for **(26 uc + 35 csu departments)**
+    * Currently accounts for **(26 uc + 29 csu departments)**
 * Humanities & Languages
-    * Currently accounts for **(210 uc + 39 csu departments)**
+    * Currently accounts for **(210 uc + 190 csu departments)**
 * Agriculture, Food & Animal
-    * Currently accounts for **(21 uc + 230 csu departments)**
+    * Currently accounts for **(21 uc + 23 csu departments)**
 * Public Administration & Law
-    * Currently accounts for **(21 uc + 163 csu departments)**
+    * Currently accounts for **(21 uc + 14 csu departments)**
 
 To see what filters are used review the following python notebook: [Filter & Sort Notebook](https://github.com/CSC4693-Fall-2026/CSC4693/blob/main/Faculty/filter_and_sort.ipynb)
 
