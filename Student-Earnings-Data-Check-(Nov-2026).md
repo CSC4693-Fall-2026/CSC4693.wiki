@@ -1,37 +1,32 @@
 # Student earnings data report
 
-These are my first notes from running the updated student notebook. The cohort and inflation details still need a closer look.
-
-The notebook finished and made three parquet files in `data/processed/`:
+The notebook made three parquet files in `data/processed/`:
 
 - `student-earnings-intermediate.parquet` has 4,706 rows.
 - `golden-student-earnings-with-buckets.parquet` has 4,706 rows.
 - `golden-student-pay-stats.parquet` has 326 institution and department summaries.
 
-I used the two Field of Study CSVs, the institution CSV, `CW2024_prelim.xlsx`, and `earning_buckets.csv`. The input files and parquet outputs are ignored by Git, so these are local files.
+I verified the local Scorecard inputs matched the November 2 zip: `CW2024_prelim.xlsx`, `FieldOfStudyData1718_1819_PP.csv`, `FieldOfStudyData2122_2223_PP.csv`, and `Most-Recent-Cohorts-Institution.csv`.
 
 ## What the data looks like so far
 
-Rishan found that about 63% of the earnings data is privacy-suppressed. one-year data, 2,617 of 4,210 values are suppressed (62.16%). There are 1,593 values available. For the five-year data, 3,009 of 4,684 are suppressed (64.24%), leaving 1,675 available. Together, that is 5,626 suppressed values out of 8,894 (63.26%).
+Rishan's estimate that about 63% of the earnings data is privacy-suppressed was close. For the one-year data, 2,617 of 4,210 values are suppressed (62.16%), leaving 1,593 available. For the five-year data, 3,009 of 4,684 are suppressed (64.24%), leaving 1,675 available. Together, that's 5,626 of 8,894 values (63.26%).
 
-The files have 4,188 institution, program, and credential records in common. There are also 496 records with no matching one-year row and 22 with no matching five-year row. Those are missing rows, not privacy suppression. The join didn't create any duplicate institution, field, and credential keys.
+The files overlap on 4,188 institution, program, and credential records. Another 496 records have no matching one-year row, and 22 have no matching five-year row. Those are missing rows, not suppressed values. The join didn't create duplicate institution, field, and credential keys.
 
-The department lookup didn't match 13 of the 4,706 records. Those rows are still in the bucketed file, but they don't appear in the department summaries because the department is blank.
+These are program records, not individual students. The notebook summarizes the program medians without weighting them by student count. The median available one-year value was $38,566 before inflation adjustment and $46,743.49 after adjustment. The five-year median was $75,412.
 
-These are program records, not individual students. The notebook summarizes the program-level medians, and does not weight them by student count. The median available one-year value was $38,566 before the notebook's adjustment and $46,743.49 after it. The five-year median was $75,412.
+Suppression is higher overall for UC than CSU. One-year values are suppressed for 55.89% of CSU records and 71.27% of UC records. For five-year values, it's 59.66% for CSU and 71.30% for UC. Bachelor's program rates are much closer, around 36% to 37% in both systems. UC master's and doctoral programs have the highest suppression. For example, 91.68% of UC doctoral five-year values are suppressed.
+
+The department lookup missed 13 records across nine program names. Some look like clear fits for existing buckets, such as Publishing under Humanities & Languages and Basic Skills/Remedial Education under Education. Data Analytics could go under Computer Science or Science & Mathematics. Accounting and Computer Science, and Family and Consumer Economics, need a group decision. None of the 13 records has usable earnings in either year, so mapping them would not change these summary results.
 
 ## Stuff we need to check
 
-We agreed to use `EARN_MDN_HI_1YR` from `FieldOfStudyData1718_1819_PP.csv` and `EARN_MDN_5YR` from `FieldOfStudyData2122_2223_PP.csv` for the 2017–18 comparison. I used those fields in the run. The rows don't have a graduation-year column, so I still need to check the College Scorecard data dictionary to make sure the two fields cover the cohort we think they do.
+We chose `EARN_MDN_HI_1YR` from `FieldOfStudyData1718_1819_PP.csv` and `EARN_MDN_5YR` from `FieldOfStudyData2122_2223_PP.csv` for the 2017–18 comparison. The College Scorecard data dictionary says the one-year field covers a pooled AY 2016–17 and AY 2017–18 graduate cohort. It was measured in calendar years 2018 and 2019 and adjusted to 2020 dollars. So the one-year value isn't for the 2017–18 class alone.
 
-The notebook also converts the one-year value from 2020 dollars to 2024 dollars and keeps the original column. It uses a CPI-U inflation factor of 1.212039, this matched the CPI values from [BLS annual averages](https://www.bls.gov/regions/mid-atlantic/data/consumerpriceindexannualandsemiannual_table.htm). College Scorecard says earnings are already adjusted for inflation, though, so I want to confirm the dollar-year for these exact fields before relying on the adjusted comparison. [College Scorecard documentation](https://collegescorecard.ed.gov/files/FieldOfStudyDataDocumentation.pdf)
+The October 2024 data dictionary doesn't map the newer `FieldOfStudyData2122_2223_PP.csv` file. I can't confirm which graduating years the five-year field covers or what dollar-year it uses. That means we can't yet call this a same-cohort comparison. We need a cohort map for the version in the November 2 zip. If it says the two measures cover different pools, we should either find a matching pair or describe them as separate cohorts.
 
-The earnings data are linked to federal student aid records. They leave out people who were enrolled or didn't work during the measurement year, so they don't represent every graduate. Also, with this much suppression, our summaries only cover the programs with reported values.
+The notebook adjusts the one-year value from 2020 to 2024 dollars with a CPI-U factor of 1.212039. The CPI values match the [BLS annual averages](https://www.bls.gov/regions/mid-atlantic/data/consumerpriceindexannualandsemiannual_table.htm). College Scorecard earnings are already adjusted for inflation, so we need the five-year measure's dollar-year before comparing it with the adjusted one-year value. Keep the original and adjusted one-year columns, and don't adjust a value twice. See the [College Scorecard data dictionary](https://collegescorecard.ed.gov/assets/CollegeScorecardDataDictionary.xlsx) and [field-of-study documentation](https://collegescorecard.ed.gov/files/FieldOfStudyDataDocumentation.pdf).
 
-## Files and rerunning the notebook
+The earnings data are linked to federal student aid records. They exclude people who were enrolled or didn't work during the measurement year, so they don't represent every graduate. The high suppression also means the summaries cover only the programs with reported values.
 
-The notebook already looks for the input files in `data/raw/`. I think we should keep the large CSVs and Excel file there and leave them out of Git. It would help to keep a small note with the Scorecard release, where the files came from, and when we downloaded them, so we can find the same versions later. That's my suggestion for now, not something the group has agreed on.
-
-To run it again, put the five input files in `data/raw/`, open `data-pipline/Student_Pipeline.ipynb` in Jupyter, and click **Run All**. Install the packages in `requirements.txt` first if that environment doesn't have them.
-
-I still need to check the cohort map and dollar-year basis, look at the 13 department names that didn't match, and decide how we want to explain the suppression in the final report. This is just a starting point.
