@@ -57,7 +57,7 @@ The pipelines both use filters on title and department to identify instructional
 
 ### UC Pipeline
 
-1. **Load and standardize raw data.** Read in the raw excel workbooks data, lowercase columns names, trim white space, and standadize numeric fields.
+1. **Load and standardize raw data.** Read in the raw excel workbooks data, lowercase columns names, trim white space, and standardize numeric fields.
 
 2. **Identify likely instructional records.** Search the combined title and department text for professor, lecturer, adjunct, and instructor abbreviations
 
