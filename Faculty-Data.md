@@ -1,59 +1,5 @@
 # Faculty Data Updated 10/16/2026 
 
-Currently accounting for **11** schools and **56,124** faculty
-
-To see current Faculty analysis: [Faculty Analysis Notebook](https://github.com/CSC4693-Fall-2026/CSC4693/blob/Faculty-Data/Faculty/analyze_faculty.ipynb)
-
-## Shape and Schema of the Data
-
-The dataset we are building for the faculty salary contains the following columns.
-
-| Column    | Type | Description |
-| -------- | ------- | ------- |
-| year  | INT    |  The reporting year of the record (currently ranging from 2013 to 2024).   |
-| campus | STR     | The specific university campus (e.g., "santa cruz", "berkeley", etc.).    |
-| first_name    | STR    | Faculty member's first name.   |
-| last_name  |  STR  | Faculty member's last name.   |
-| title_name  |  STR  |  Faculties listed staff title.  |
-| department |  STR  | Standardized faculty department bucket. (see below) |
-| base_pay | INT | Base faculty salary. |
-| gross_pay | INT | Total faculty compensation. |
-| overtime_pay | INT | faculty overtime compensation. |
-| other_pay | INT | Additional stipends, bonuses, or other compensation. |
-
-Raw data and cleaned parquets can be found at the following [Google Drive](https://drive.google.com/drive/folders/1JIC3yfQ-2-siGTgWW8LAvi-2jwqDDESW?usp=drive_link)
-
-## Department Buckets
-
-After reviewing the research done by the [Academic Pay Lab](https://www.academicpaylab.org/), looking at the data we had, and using Cal Poly SLOs departments we have come up with the following department buckets.
-
-*Note from the UC data alone there existed over 4000 unique departments so distilling is very necessary.*
-
-* Engineering 
-    * Currently accounts for **(191 uc + 65 csu departments)**
-* Computer Science
-    * Currently accounts for **(80 uc + 61 csu departments)**
-* Science & Mathematics
-    * Currently accounts for **(478 uc + 78 csu departments)**
-* Medicine & Heath Sciences
-    * Currently accounts for **(2,329 uc + 55 csu departments)**
-* Business, Economics & Finance
-    * Currently accounts for **(177 uc + 104 csu departments)**
-* Agriculture, Food & Animal
-    * Currently accounts for **(63 uc + 35 csu departments)**
-* Architecture & Environmental Design
-    * Currently accounts for **(118 uc + 39 csu departments)**
-* Humanities & Languages
-    * Currently accounts for **(457 uc + 230 csu departments)**
-* Social Sciences & Communication
-    * Currently accounts for **(340 uc + 163 csu departments)**
-* Education & Public Administration
-    * Currently accounts for **(114 uc + 102 csu departments)**
-
-To see what filters are used review the following python notebook: [Filter & Sort Notebook](https://github.com/CSC4693-Fall-2026/CSC4693/blob/main/Faculty/filter_and_sort.ipynb)
-
-*Uncategorizable or administrative/support units not fitting these educational departments were filtered out in an "Other" category during processing.* 
-
 ## Methodology & Data Collection Notes
 
 * All current data from the UC's was obtained via a California Public Records Act (CPRA) filing McCay filed on 9/16/26 as of 9/21/26 the CSUs have not responded. They only had department data for after 2013 hence why we are not doing 2013-2024 as opposed to the records that Transparent California had. 
