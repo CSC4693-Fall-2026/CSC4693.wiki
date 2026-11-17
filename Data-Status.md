@@ -72,10 +72,39 @@ These are the department buckets we are using.
 
 To see what filters are used review the data pipeline.
 
-## Issues, Methodology, & Data Collection Notes
+
+## Data Cleaning and Filtering Overview
+
+The faculty pipeline combines our UC & CSU salary records (covering 2013-2024) into comparable datasets. 
+
+UC salary and department information comes from a California Public Records Act (CPRA) filed on 9/16/26. CSU salary information comes from Transparent California, while scraped university directories supply department, campus, and some academic-title information.
+
+The pipelines both use filters on title and department to identify instructional faculty {tenure_track, lecturer} and exclude non instructional and medial roles. Departments are then grouped into *10* buckets as shown above. *Unmatched get put into Other*
+
+## Pipeline Walkthrough
+
+### UC Pipeline
+
+1. **Load and standardize raw data.** Read in the raw excel workbooks data, lowercase columns names, trim white space, and standadize numeric fields.
+
+2. **Identify likely instructional records.** Search the combined title and department text for professor, lecturer, adjunct, and instructor abbreviations
+
+3. **Classify titles and departments.** Assign roles, remove clinical titles, apply department bucketing logic.
+
+4. **Export final.** Keep as tenure_track or lecturer, preserve the detailed UC title as original_title, add system = UC, replace names with generated identifiers, and save the cleaned parquet.
 
 
-* All current data from the UC's was obtained via a California Public Records Act (CPRA) filing McCay filed on 9/16/26 as of 9/21/26 the CSUs have not responded. They only had department data for after 2013 hence why we are not doing 2013-2024 as opposed to the records that Transparent California had. 
+### CSU Pipeline
+
+1. **Load and standardize payroll data.** Combine Transparent California CSVs, extract the reporting year from each filename, standardize text and financial fields, and remove records without names.
+
+2. **Clean names and remove duplicates.** Normalize names, remove middle initials and suffixes, and handle “Last, First” formatting. Remove duplicate payroll records using year, normalized name, and job title.
+
+3. **Join payroll to scraped directories.** Exclude payroll records classified as staff, then match the remaining records to scraped directory entries using names. The directory supplies campus, department, and academic-title information. Remove exact duplicate joined rows.
+
+4. **Apply department and employment filters.** Assign department buckets and remove medical matches. Remove non educational titles. Remove supplemental teaching-pay roles, including summer-session, extension, and additional-employment records.
+
+5. **Classify titles, clean, and export.** Determine `tenure_track` or `lecturer`, prioritizing the Transparent California title and using the scraped title as a fallback. Standardize campus labels, add `system = CSU`, replace names with generated identifiers, and save the cleaned parquet.
 
 **Note of Tenure and Hire Year Tracking**
 
