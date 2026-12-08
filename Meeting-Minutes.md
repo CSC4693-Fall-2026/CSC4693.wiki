@@ -13,3 +13,4 @@ Below are the compiled meeting minutes from previous classes, update every Tuesd
 | [10/27/2026](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Meeting-notes-10-27-2026) | Sam |
 | [11/3/2026](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Meeting-notes-11-3-2026) | Pranav |
 | [11/10/2026](https://github.com/CSC4693-Fall-2026/CSC4693/wiki/Meeting-notes-11-10-2026) | Nick |
+| [11/17/2026]() | Sid |
