@@ -1,3 +1,12 @@
+The final decision is to present our findings in a scrolly telling fashion splitting the report into:
+- intro
+- pay gap explorer
+- lecture interactive visual
+- growth visualizations
+- methodology
+
+Below is some initial group work that explores other example websites and we gathered some thoughts about what we want in our final product. These initial findings influenced the direction of our final result and gave us ideas of what we want to implement. 
+
 Group: Weston, Grace, Nick, Lelia
 
 Questions:
