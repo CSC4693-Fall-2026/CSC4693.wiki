@@ -6,7 +6,6 @@ Questions after first draft: 12/3/2026
 5. The “Where do graduates out-earn faculty?” slide is weird, because we basically just covered that in the share logic earlier? But now using different terminology. This feels like we are starting over in the narrative using different words.
 6. In the “How does percentage of lecturers impact these gaps?” Why are UC and CSU separate? Don’t we want to compare them? I have a hard time parsing this visualization, it is not nearly as easy to understand as the first section. We seem to go from scrollytelling spoon feeding to me figuring out a dashboard. What story am I supposed to take away from this section?
 7. Also don’t understand what “How does the pay gap change with the comparison?” is trying to tell me. It has too much info and it’s clear on what the takeaway is.
-
+8. Also the same for “How might faculty pay growth shape the gap?” It seems like we got to this section and just started showing data rather than telling a story. Pull out what you want to say here.
 
 Questions proposed by Lucas Pierce 
-Also the same for “How might faculty pay growth shape the gap?” It seems like we got to this section and just started showing data rather than telling a story. Pull out what you want to say here.
