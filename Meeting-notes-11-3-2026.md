@@ -93,7 +93,8 @@ Students who get aid tend to make less than other graduates
 Cross checked against the CSU labor market
 This wasn't very fruitful due to data collection discrepancies.
 
-New groupsFaculty dataset cleaning
+New groups
+Faculty dataset cleaning
 Cutting out clinical stuff, refactoring buckets to be more cohesive and narrow, like not having education and law people in the same camp.
 Members: McCay, Pranav, Sam, Leila
 Salary focused faculty dataset audit
