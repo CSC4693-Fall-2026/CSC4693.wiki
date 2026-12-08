@@ -1,6 +1,6 @@
 # CSC 4693 (Fall 2026): Faculty vs. Graduate Compensation
 
-> **Hook:** *"DID YOUR PROFESSORS TEACH YOU TO OUT-EARN THEM?"*  
+> **Hook:** *"DID YOUR PROFESSORS TEACH THEIR STUDENTS TO OUT-EARN THEM?"*  
 > **Title:** **An Investigation into the Income Disparities Between New-Grads and Faculty**
 
 Welcome to the central hub for the CSC 4693 capstone project. Our goal is to analyze and compare faculty compensation against post-graduation student earnings across academic departments in California public universities (UC and CSU systems).
